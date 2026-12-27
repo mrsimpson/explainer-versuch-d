@@ -7,6 +7,9 @@
 /.agents/skills/lernapps-content-questions
 /.agents/skills/lernapps-content-research
 /.agents/skills/lernapps-exercise-patterns
+/.agents/skills/lernapps-explainer
+/.agents/skills/lernapps-explainer-design
+/.agents/skills/lernapps-explainer-self-assessment
 /.agents/skills/lernapps-github
 /.agents/skills/lernapps-learner-check
 /.agents/skills/lernapps-listing
@@ -19,6 +22,9 @@
 /.claude/skills/lernapps-content-questions
 /.claude/skills/lernapps-content-research
 /.claude/skills/lernapps-exercise-patterns
+/.claude/skills/lernapps-explainer
+/.claude/skills/lernapps-explainer-design
+/.claude/skills/lernapps-explainer-self-assessment
 /.claude/skills/lernapps-github
 /.claude/skills/lernapps-learner-check
 /.claude/skills/lernapps-listing

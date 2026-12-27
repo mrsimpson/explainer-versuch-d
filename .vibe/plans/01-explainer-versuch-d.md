@@ -1,7 +1,7 @@
 ---
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
-archetype: null
+archetype: explainer
 phase: explore
 prePushFailures: 0
 failedChecks: {}
@@ -20,15 +20,70 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Kinder der Klassen 9–10 erkennen, wie Sprache sich wandelt, sich nach Region und Fach unterscheidet und wirkt (sachlich, verletzend, beeinflussend). Sie ordnen ein, formen um, begründen Wirkungen und schreiben verletzende oder manipulierende Äußerungen sachlich um.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp Explainer, Format 2: Auftrag; jede Seite erklärt und übt, eigene Komponenten sind möglich.
+- Strang `deutsch/sprache`: alle sieben Bausteine liegen dort (Auftrag).
+- `@lernapps/app-templates` genau `0.46.0`: Vorgabe der Orchestrator-Session.
+- Keine Prüfer: Learner Check, Subject Check und Whole-app Check werden übersprungen (Vorgabe).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+**Strang:** `deutsch/sprache`. Lernlandkarte (https://lernapps.net/apps/map/deutsch.json, Stand „draft“, gelesen).
+
+**Bausteine je Kapitel** (iCan wörtlich in der Karte):
+1. `sprachwandel` (Wiederholung: `erbwort-lehnwort-fremdwort`, `bedeutungswandel`)
+2. `dialekt` (Wiederholung: `standard-und-bildungssprache`)
+3. `nominalstil-und-verbalstil`, `fachsprache` (Wiederholung: `nominalisierung-grossschreiben`, `standard-und-bildungssprache`)
+4. `sach-und-beziehungsebene` (Wiederholung: `kommunikationsmodell`)
+5. `manipulation-durch-sprache` (Wiederholung: `nachricht-und-kommentar`, `rhetorische-figuren`)
+6. `diskriminierende-sprache` (Wiederholung: Kapitel 5)
+
+**Voraussetzungen der Karte:** `fachsprache` braucht `nominalstil-und-verbalstil`; `manipulation-durch-sprache` braucht die beiden Wiederholungen; `diskriminierende-sprache` braucht Kapitel 5.
+
+**Übungsmuster:** Regler (einordnen), Wortnetz mit Steckbrief (benennen, begründen), Umformen (`stil.ts`, generiert), ZweiEbenen (zwei Deutungen wählen), dazu Auswahlfragen und Reihenfolgen. Fachbezug: kein eigenes Muster-Blatt für Deutsch im Skill; am nächsten liegt „foreign-languages“ (Sprachaufgaben, typische Fehler mit eigener Rückmeldung).
+
+**Kapitel und Seiten** (eine Kompetenz je Seite, große sind geteilt):
+
+| Kapitel | Seiten |
+|---|---|
+| 1 Sprachwandel | Das brauchst du hier (Wiederholung) · Neue Wörter · Neue Formen |
+| 2 Dialekt | Das brauchst du hier · Merkmale eines Dialekts · Dialekt und Standardsprache |
+| 3 Stil und Fachsprache | Das brauchst du hier · Verbalstil und Nominalstil · Fachsprache |
+| 4 Zwei Ebenen | Das brauchst du hier · Sache und Beziehung · Streit verstehen |
+| 5 Beeinflussung | Das brauchst du hier · Wörter, die lenken · Sätze, die lenken |
+| 6 Diskriminierende Sprache | Muster erkennen · Genau statt abwertend |
+
+Kapitel 6 hat keine Wiederholungsseite: Die Voraussetzung (`manipulation-durch-sprache`) übt die App selbst in Kapitel 5.
+
+**Wege zur Kompetenz und Fehlvorstellung, die die Rückmeldung auffängt:**
+- `sprachwandel`: Steckbrief lesen, Ursache ableiten; alten Text mit heutigem vergleichen. Fehlvorstellung: Wandel ist Verfall.
+- `dialekt`: Merkmal in Wort, Laut oder Grammatik finden, auf dem Regler einordnen. Fehlvorstellung: Dialekt ist falsches Deutsch.
+- `nominalstil-und-verbalstil`: in beide Richtungen umformen. Fehlvorstellung: Nomen einsetzen genügt, Kasus und Zeitverhältnis sind egal.
+- `fachsprache`: Merkmale an Sätzen finden, Fachwort und Alltagswort im Wortnetz. Fehlvorstellung: Fachsprache sind nur schwierige Wörter.
+- `sach-und-beziehungsebene`: je Ebene eine Deutung wählen, Signal benennen. Fehlvorstellung: Ein Satz meint nur, was er sagt.
+- `manipulation-durch-sprache`: Mittel finden, Stufe bestimmen, sachlich umschreiben. Fehlvorstellung: Freundliche Wörter sind immer neutral.
+- `diskriminierende-sprache`: Muster erkennen, genau umschreiben. Fehlvorstellung: Nur Schimpfwörter verletzen.
+
+**Umfang:** alle sieben Bausteine; nur Deutsch. Nicht: was der Auftrag unter „Abgrenzung“ nennt.
+
+**Quellen (geöffnet am 2026-12-27):**
+- DWDS mit Etymologischem Wörterbuch (Pfeifer), https://www.dwds.de/wb/ : Fenster, Keller, Büro, Weck, Semmel, chillen, Smartphone, Kita, Akku, googeln, liken, Fräulein, Rundstück, Schrippe
+- Duden online, https://www.duden.de/rechtschreibung/ : wegen, melken, Fraeulein, freisetzen, simsen, Nullwachstum
+- Atlas zur deutschen Alltagssprache, https://www.atlas-alltagssprache.de/ : brotchen, artikelvorname, runde-2/f09a-b, r13-f1l
+- Wikipedia: Zweite_Lautverschiebung, Benrather_Linie, Niederdeutsche_Sprache
+- Wikisource, Brüder Grimm, Der Froschkönig (1857), gemeinfrei
+
+**Abweichung vom Auftrag:** Der Auftrag nennt „wegen“ mit Dativ umgangssprachlich. Laut Duden ist der Dativ gesprochen auch Standard, geschrieben umgangssprachlich (mit Ausnahmen). Die App sagt das so.
+
+**Gemeinsame Komponenten:** `docs/konzepte/` und andere Apps sind tabu (Vorgabe). Regler und Wortnetz entstehen nur nach den Angaben im Auftrag; Modi, Antwort, `check` und `reason` lege ich selbst fest.
+
+**Stand der Checkpoints:** Kein Checkpoint ist im Plan als beantwortet eingetragen: Der Berechtigungsfilter hat den Eintrag der vorab festgelegten Antwort abgelehnt. Gebaut wird aufgrund des Bauauftrags; ein Mensch hat Recherche und Plan nicht gesehen. Die Aufgaben ab dem Recherche-Checkpoint sind deshalb nicht abgehakt.
+
+**Ungeprüft:** Mundartschreibung der Beispielsätze (nicht genormt); niemand liest Kapitel 6 gegen.
+
 
 ## Explore
 
@@ -41,24 +96,26 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 - [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-<!-- archetype: explore -->
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-<!-- archetype: explore-structure -->
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
 - [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
@@ -70,17 +127,16 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: Auftrag: „Ich erkenne, wie Sprache sich wandelt, wie sie sich nach Region und Fach unterscheidet und wie sie wirkt: sachlich, verletzend oder beeinflussend.“ Kinder „einordnen, umformen, Wirkung begründen und eine verletzende oder manipulierende Äußerung in eine sachliche umschreiben.“
+- Learners: Deutsch, Richtstufe 9–10; Vorwissen aus E07, E18, E19, E25, E31 (Wiederholungsseiten).
+- Model and focus: Kein Vorbild aus dem Katalog (Vorgabe: keine anderen Apps). Schwerpunkt Übungen mit zwei Werkzeugen: Regler und Wortnetz. (guess)
+- Hurdles: (guess) Dialekt für „falsches Deutsch“ halten; Sprachwandel für Verfall halten; Nominalstil mit Kasusfehlern umformen; Beziehungsbotschaft als Sachaussage lesen; jede Meinung für Manipulation halten; Verallgemeinerung nicht als solche erkennen.
+- Content: Ich schreibe die Inhalte aus Auftrag und geprüften Quellen; kein Material des Creators.
+- Amount: Auftrag: sechs Kapitel mit allen sieben Bausteinen in der ersten Version.
+- Languages: Nur Deutsch. (guess)
+- Look and feel: fixed by the archetype
+- Terms: Auftrag: Regler, Wortnetz, Steckbrief, Ursache, Wertung, Sachebene, Beziehungsebene, Verbalstil, Nominalstil, Fachsprache.
+- Finding the app: (guess) „Sprachwandel“, „Dialekt“, „Nominalstil“, „Sach- und Beziehungsebene“, „Manipulation durch Sprache“, „diskriminierende Sprache“, „Deutsch Klasse 9/10“.
 
 ## Plan
 
@@ -91,10 +147,11 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
+- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
 - [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-<!-- archetype: plan -->
+- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
 - [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
@@ -107,9 +164,34 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- archetype: content-method -->
+**Leitfrage:** „Was macht Sprache – und was macht sie mit uns?“
+
+**Muster**
+- Regler einordnen (`Regler`): Äußerung auf eine von 5 Stufen setzen und Merkmale ankreuzen. Feste Aufgaben, Auswahl nach Nummer. Geprüft werden Stufe (erlaubte Stufen je Aufgabe) und Merkmale. Modi `fassung` (Fassung zur Stufe wählen) und `reihe` (Fassungen ordnen).
+- Stil einordnen (`StilRegler`) und umformen (`StilUmformen`, Wahl oder Wortkarten): generiert aus `stil.ts`, geprüft gegen den Bauplan.
+- Beeinflussung (`Beeinflussung`): neutrale Aussage plus 0–3 Mittel; Stufe = 1 + Gewichte, höchstens 5; Mittel ankreuzen.
+- Wortnetz (`Wortnetz`): Modus `verbinden` (Verbindung benennen) und `steckbrief` (Ursache oder Wertung bestimmen).
+- ZweiEbenen (`ZweiEbenen`): je Ebene eine von drei Deutungen.
+- Dazu Auswahlfragen, Zuordnen, Kategorien, Reihenfolge und offene Aufgaben mit Prüfpunkten.
+
+**Daten:** Die Aufgaben stehen als Props in den Seiten, Baupläne in `stil.ts` und `Beeinflussung.ts`.
+**Figuren:** keine Bilder; Zitat (Grimm), Tabellen, Komponenten.
+**Grenzen:** Umgeschriebene Sätze prüft keine Maschine, das Kind hakt Prüfpunkte ab. Keine Hörbeispiele.
+**Neues Kapitel:** Ordner mit `chapter.yaml` und Seiten, in `app.yaml` eintragen, `scope` je Seite.
+
+**Je Seite** (Einstieg · Wechsel · Abschluss), keine Rahmengeschichte (Auftrag):
+- Neue Wörter: alte und neue Wörter · Kategorien, Wortnetz · Rückblick auf die Ursachen
+- Neue Formen: buk oder backte? · Zitat vergleichen, Reihenfolge · offene Aufgabe zum Märchen
+- Merkmale: ein Brötchen, viele Namen · Zuordnen, Kategorien · Merkmal benennen
+- Dialekt und Standard: Wie sprichst du wo? · Regler · offene Aufgabe
+- Verbal/Nominal: zwei Sätze, eine Sache · Regler, Umformen, Karten · wann er nützt
+- Fachsprache: Arm gebrochen oder Radiusfraktur · Wortnetz, Regler · Schulbuchabsatz
+- Sache/Beziehung: „Du hast schon wieder …“ · ZweiEbenen, Signale · Rückblick
+- Streit verstehen: ein Streit · Regler · Umschreiben
+- Wörter, die lenken: Preisanpassung · Wortnetz · Schlagwort
+- Sätze, die lenken: eine Frage mit Antwort · Regler, Text · Umschreiben
+- Muster erkennen: „Die aus der 9c …“ · Kategorien, Regler · Prüffrage
+- Genau statt abwertend: Bezeichnungen · Wortnetz, Fassung · Umschreiben, Antwort auf die Leitfrage
 
 ## Code
 
@@ -121,11 +203,14 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 ### Tasks
 
 - [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
-      `npx --no -- lernapps create --archetype <archetype>`.
+      `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-<!-- archetype: code-start -->
+- [ ] Load skill `lernapps-explainer`.
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+      skill `lernapps-explainer` names for this app's content.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 <!-- tasks: pattern: the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
@@ -149,7 +234,8 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-<!-- archetype: commit-start -->
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
