@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stil und Fachsprache
+summary: Wann stecken Handlungen in Nomen, und woran erkennst du eine Fachsprache?
+pages: [wiederholung, verbal-nominal, fachsprache]

@@ -1,0 +1,168 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fachsprache
+competencies: [fachsprache]
+scope: "Fachsprache hat Fachwörter und lange Zusammensetzungen, Passiv und Sätze ohne handelnde Person und oft Nominalstil. Ein Fachwort ist genauer festgelegt als das Alltagswort. Beispiele aus Medizin, Chemie, Biologie."
+blocks:
+  - type: section
+    id: einstieg
+    title: Gebrochen oder frakturiert?
+    blocks:
+      - type: text
+        text: "Du sagst: „Ich habe mir den Arm gebrochen.“ Im Bericht der Klinik steht: „Fraktur der Speiche“. Was leistet die zweite Fassung?"
+  - type: section
+    id: merkmale
+    title: Woran du Fachsprache erkennst
+    blocks:
+      - type: text
+        text: "Eine **Fachsprache** ist die Sprache eines Fachs. Ein Fachwort ist genau festgelegt: „Fraktur der Speiche“ sagt, welcher Knochen gebrochen ist."
+      - type: table
+        caption: Merkmale
+        header: [Merkmal, Beispiel]
+        rows:
+          - ["Fachwort", "Fraktur, Fotosynthese"]
+          - ["lange Wörter", "Siedetemperatur"]
+          - ["Passiv, ohne Person", "Die Lösung wird erhitzt."]
+          - ["Nominalstil", "Nach der Erwärmung …"]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: fachwort-netz
+        component: Wortnetz
+        props:
+          modus: verbinden
+          tasks:
+            - kern: Fraktur
+              netz:
+                - { wort: Knochenbruch, verbindung: [Synonym] }
+                - { wort: Verletzung, verbindung: [Oberbegriff] }
+                - { wort: Speichenbruch, verbindung: [Unterbegriff] }
+                - { wort: Gips, verbindung: ["keine davon"] }
+              erklaerung: "Die Speiche ist ein Unterarmknochen. Ein Speichenbruch ist eine Fraktur, eine Fraktur ist eine Verletzung."
+        examples:
+          accepted:
+            - { answer: { verbindungen: [Synonym, Oberbegriff, Unterbegriff, "keine davon"] } }
+          rejected:
+            - { answer: { verbindungen: [Gegenwort, Oberbegriff, Unterbegriff, "keine davon"] } }
+      - type: vue-component
+        id: fach-regler
+        component: Regler
+        props:
+          modus: einordnen
+          links: Alltagssprache
+          rechts: Fachsprache
+          mitte: gemischt
+          tasks:
+            - aeusserung: "Wir machen das Wasser heiß."
+              stufen: [1]
+              merkmale:
+                - { text: "„wir“: ein Mensch handelt", da: true, warum: "„wir“ nennt, wer handelt." }
+                - { text: "Fachwort", da: false, warum: "„Wasser“ und „heiß“ sind Alltagswörter." }
+                - { text: "Passiv ohne Person", da: false, warum: "Der Satz steht im Aktiv." }
+              erklaerung: "Alltagswörter und handelnde Person."
+            - aeusserung: "Die Lösung wird zum Sieden erhitzt."
+              stufen: [4, 5]
+              merkmale:
+                - { text: "Fachwort", da: true, warum: "„Sieden“ ist der genaue Ausdruck aus den Naturwissenschaften." }
+                - { text: "Passiv ohne Person", da: true, warum: "Niemand wird genannt, der erhitzt." }
+                - { text: "„wir“: ein Mensch handelt", da: false, warum: "Es steht kein „wir“ da." }
+              erklaerung: "Fachwort und unpersönliches Passiv."
+            - aeusserung: "Er hat sich den Arm gebrochen."
+              stufen: [1, 2]
+              merkmale:
+                - { text: "Alltagswörter", da: true, warum: "Alle Wörter kennt jedes Kind." }
+                - { text: "Fachwort", da: false, warum: "„Arm“ und „gebrochen“ sind Alltagswörter." }
+              erklaerung: "Alltagssprache."
+            - aeusserung: "Es liegt eine Fraktur der Speiche vor."
+              stufen: [4, 5]
+              merkmale:
+                - { text: "Fachwort", da: true, warum: "„Fraktur“ ist das Fachwort für Knochenbruch." }
+                - { text: "Nomen statt Verb", da: true, warum: "Die Handlung steckt im Nomen „Fraktur“." }
+                - { text: "lockere Wendung", da: false, warum: "Nichts klingt locker." }
+              erklaerung: "Fachwort im Nominalstil."
+            - aeusserung: "Pflanzen machen aus Licht ihr Essen."
+              stufen: [1, 2]
+              merkmale:
+                - { text: "Alltagswörter", da: true, warum: "„machen“ und „Essen“ sind Alltagswörter." }
+                - { text: "Fachwort", da: false, warum: "Kein Wort ist ein festgelegter Fachbegriff." }
+              erklaerung: "Alltagssprache, fachlich ungenau."
+            - aeusserung: "Bei der Fotosynthese wird Traubenzucker aus Kohlenstoffdioxid und Wasser gebildet."
+              stufen: [4, 5]
+              merkmale:
+                - { text: "Fachwort", da: true, warum: "„Fotosynthese“ und „Kohlenstoffdioxid“ sind Fachwörter." }
+                - { text: "Passiv ohne Person", da: true, warum: "„wird … gebildet“ nennt niemanden, der handelt." }
+                - { text: "lockere Wendung", da: false, warum: "Nichts klingt locker." }
+              erklaerung: "Fachwörter und Passiv."
+        examples:
+          accepted:
+            - { answer: { stufe: 1, merkmale: [0] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 5, merkmale: [0] }, seed: 1 }
+      - type: categorization
+        id: fach-merkmale
+        text: "Welches Merkmal der Fachsprache zeigt das Beispiel?"
+        criterion: "Merkmal: sprachliches Mittel"
+        categories: [Fachwort, lange Zusammensetzung, Passiv]
+        items:
+          - {
+              text: "„Appendizitis“",
+              category: Fachwort,
+              hint: "Ist das ein Satz, ein zusammengebautes Wort oder ein Begriff aus der Medizin?",
+              reason: "Der medizinische Begriff für die Entzündung am Wurmfortsatz.",
+            }
+          - {
+              text: "„Kohlenstoffdioxidkonzentration“",
+              category: lange Zusammensetzung,
+              hint: "Zähle, aus wie vielen Teilen das Wort besteht.",
+              reason: "Mehrere Wörter in einem.",
+            }
+          - {
+              text: "„Die Probe wird gewogen.“",
+              category: Passiv,
+              hint: "Wer wiegt hier?",
+              reason: "Kein Mensch wird genannt.",
+            }
+          - {
+              text: "„Sauerstoffversorgungsstörung“",
+              category: lange Zusammensetzung,
+              hint: "Zähle, aus wie vielen Teilen das Wort besteht.",
+              reason: "Mehrere Wörter in einem.",
+            }
+          - {
+              text: "„Das Metall wird geschmolzen.“",
+              category: Passiv,
+              hint: "Wer schmilzt hier?",
+              reason: "Kein Mensch wird genannt.",
+            }
+        explanation: In Fachtexten treten diese Mittel oft zusammen auf.
+      - type: text
+        text: "Lies diesen Absatz, wie er in einem Schulbuch stehen könnte: „Nach der Erwärmung der Flüssigkeit erfolgt bei 100 °C und Normaldruck der Übergang von Wasser in den gasförmigen Zustand. Dieser Vorgang wird als Verdampfen bezeichnet.“"
+      - type: multiple-choice
+        id: absatz-regler
+        text: "Wo liegt der Absatz auf den beiden Reglern?"
+        options:
+          - {
+              text: "Nah beim Nominalstil",
+              correct: true,
+              info: "„Nach der Erwärmung“, „der Übergang“: Die Handlungen stecken in Nomen.",
+            }
+          - {
+              text: "Nah bei der Fachsprache",
+              correct: true,
+              info: "„Normaldruck“, „gasförmig“, „Verdampfen“ und Passiv.",
+            }
+          - {
+              text: "Nah bei der Alltagssprache",
+              correct: false,
+              info: "Im Alltag sagst du: „Wenn Wasser heiß genug ist, verdampft es.“",
+            }
+        explanation: "Beide Regler stehen weit rechts. Fachtexte nutzen oft beides."
+      - type: open-task
+        id: fach-erklaeren
+        task: "Erkläre den Absatz einer jüngeren Person in eigenen Worten."
+        points:
+          - { text: "Du benutzt Verben, wo im Absatz Nomen stehen.", source: "/stil/verbal-nominal/#regel" }
+          - { text: "Du erklärst das Fachwort „Verdampfen“.", source: "/stil/fachsprache/#merkmale" }
+          - { text: "Du nennst, dass Wasser dabei zu Gas wird.", source: "/stil/fachsprache/#merkmale" }
+        solution: "Zum Beispiel: „Wenn du Wasser auf 100 Grad erhitzt, fängt es an zu kochen. Dabei wird es zu Gas. Das nennt man Verdampfen.“"

@@ -4,7 +4,7 @@ strand: deutsch/sprache
 title: Sprache und Wirkung
 intro: "Was macht Sprache – und was macht sie mit uns? Sprache ändert sich, zeigt, woher wir kommen, und kann informieren, lenken oder verletzen. Hier übst du, das zu erkennen."
 languages: [de]
-chapters: [sprachwandel, dialekt]
+chapters: [sprachwandel, dialekt, stil]
 sources:
   - title: DWDS – Digitales Wörterbuch der deutschen Sprache
     url: https://www.dwds.de/

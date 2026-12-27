@@ -223,7 +223,7 @@ Kapitel 6 hat keine Wiederholungsseite: Die Voraussetzung (`manipulation-durch-s
       Creator: Angenommen, wie du es vorschlägst. Offene Fragen entscheidest du selbst und schreibst sie in den Plan.
 - [x] Kapitel 2 fertig: Wiederholung und Merkmale eines Dialekts
 - [x] Kapitel 1 Sprachwandel: Wortnetz bauen, Wiederholung, Neue Wörter, Neue Formen
-- [ ] Kapitel 3 Stil und Fachsprache: stil.ts, StilRegler, StilUmformen, Test mit vielen Seeds
+- [x] Kapitel 3 Stil und Fachsprache: stil.ts, StilRegler, StilUmformen, Test mit vielen Seeds
 - [ ] Kapitel 4 Zwei Ebenen: ZweiEbenen, Sache und Beziehung, Streit verstehen
 - [ ] Kapitel 5 Beeinflussung: Beeinflussung (generiert), Wertung im Wortnetz
 - [ ] Kapitel 6 Diskriminierende Sprache: Muster erkennen, Genau statt abwertend

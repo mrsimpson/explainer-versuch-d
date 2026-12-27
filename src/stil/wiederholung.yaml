@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/nominalisierung-grossschreiben
+scope: "Wiederholung: Großschreibung von Nominalisierungen."
+blocks:
+  - type: text
+    text: "**Großschreibung von Nominalisierungen:** Wird ein Verb zum Nomen, schreibst du es groß. Aus „landen“ wird „die Landung“ oder „das Landen“. Signale sind Artikel („das Landen“), Präposition mit Artikel („beim Landen“) oder Adjektiv („lautes Landen“)."
+  - type: text
+    text: "Außerdem hilft dir die **Bildungssprache** aus Kapitel Dialekt: Fachsprache ist eine genaue Form davon."
+  - type: self-test
+    question: "Welche Schreibung stimmt?"
+    options:
+      - {
+          text: "„Beim Lesen der Anleitung fiel der Fehler auf.“",
+          correct: true,
+          info: "„beim“ zeigt: „Lesen“ ist ein Nomen.",
+        }
+      - {
+          text: "„Beim lesen der Anleitung fiel der Fehler auf.“",
+          correct: false,
+          info: "Nach „beim“ steht ein Nomen, also groß.",
+        }
