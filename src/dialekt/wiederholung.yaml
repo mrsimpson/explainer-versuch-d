@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/standard-und-bildungssprache
+scope: "Wiederholung: Alltagssprache, Standardsprache und Bildungssprache."
+blocks:
+  - type: text
+    text: "**Standard- und Bildungssprache** brauchst du, um Dialekt zu vergleichen. Die **Standardsprache** gilt überall: Nachrichten, Schule, Wörterbücher. **Alltagssprache** sprichst du locker mit Familie und Freunden. **Bildungssprache** ist genau und sachlich, etwa in Sachtexten."
+  - type: self-test
+    question: "Welcher Satz ist am ehesten Bildungssprache?"
+    options:
+      - {
+          text: "„Die Temperatur stieg im Lauf des Tages deutlich an.“",
+          correct: true,
+          info: "Genaue Wörter, vollständiger Satz, keine Gefühle.",
+        }
+      - { text: "„Boah, war das heiß heute!“", correct: false, info: "Ausruf und lockere Wörter: Alltagssprache." }

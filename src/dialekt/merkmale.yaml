@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Merkmale eines Dialekts
+competencies: [dialekt]
+scope: "Ein Dialekt gehört zu einer Region. Er hat eigene Wörter, Laute und Grammatik, zum Beispiel Semmel, Schrippe, Weck und Rundstück für Brötchen, niederdeutsch Water, Appel, maken, und den Artikel vor Vornamen. Er ist kein falsches Deutsch."
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Brötchen, viele Namen
+    blocks:
+      - type: text
+        text: "Du bestellst in vier Städten dasselbe Gebäck. In jeder Bäckerei hörst du ein anderes Wort. Kennst du sie?"
+      - type: table
+        caption: Wörter für das Brötchen
+        header: [Wort, Wo du es hörst]
+        rows:
+          - ["Semmel", "Bayern und Österreich"]
+          - ["Schrippe", "Berlin"]
+          - ["Weck, Weckle", "Südwesten"]
+          - ["Rundstück", "Hamburg"]
+  - type: section
+    id: merkmale
+    title: Wörter, Laute, Grammatik
+    blocks:
+      - type: text
+        text: "Ein **Dialekt** gehört zu einer Region. Du erkennst ihn an drei Arten von Merkmalen. Er folgt Regeln und ist kein falsches Deutsch."
+      - type: table
+        caption: Drei Arten von Merkmalen
+        header: [Art, Beispiel, Standardsprache]
+        rows:
+          - ["Wort", "Sonnabend (Norden)", "auch: Samstag"]
+          - ["Laut", "Water, Appel, maken (Niederdeutsch)", "Wasser, Apfel, machen"]
+          - ["Grammatik", "der Paul, die Anna (Mitte und Süden)", "Paul, Anna"]
+      - type: note
+        title: Auch in der Alltagssprache
+        blocks:
+          - type: text
+            text: "Den Artikel vor Vornamen hörst du von der Mitte nach Süden auch dort, wo niemand Dialekt spricht."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: broetchen-zuordnen
+        text: Ordne jedem Wort die Gegend zu.
+        pairs:
+          - { left: Semmel, right: Bayern und Österreich }
+          - { left: Schrippe, right: Berlin }
+          - { left: Weckle, right: Südwesten }
+          - { left: Rundstück, right: Hamburg }
+        explanation: Alle vier Wörter meinen ein kleines Gebäck aus Weizenmehl.
+      - type: categorization
+        id: merkmal-art
+        text: Welche Art von Merkmal ist das?
+        criterion: "Merkmal: Art"
+        categories: [Wort, Laut, Grammatik]
+        items:
+          - {
+              text: "Schlachter (für Metzger)",
+              category: Wort,
+              hint: "Würde man nur etwas anders klingen, oder sagt man etwas ganz anderes?",
+              reason: "Ein eigenes Wort für denselben Beruf.",
+            }
+          - {
+              text: "Water (für Wasser)",
+              category: Laut,
+              hint: "Vergleiche die Buchstaben in der Mitte.",
+              reason: "Dasselbe Wort, aber t statt ss.",
+            }
+          - {
+              text: "maken (für machen)",
+              category: Laut,
+              hint: "Vergleiche die Buchstaben in der Mitte.",
+              reason: "Dasselbe Wort, aber k statt ch.",
+            }
+          - {
+              text: "„die Anna“",
+              category: Grammatik,
+              hint: "Was steht vor dem Namen?",
+              reason: "Ein Artikel vor dem Vornamen ist eine Frage der Grammatik.",
+            }
+          - {
+              text: "Schrippe",
+              category: Wort,
+              hint: "Würde man nur etwas anders klingen, oder sagt man etwas ganz anderes?",
+              reason: "Ein eigenes Wort für Brötchen.",
+            }
+          - {
+              text: "Appel (für Apfel)",
+              category: Laut,
+              hint: "Vergleiche die Buchstaben in der Mitte.",
+              reason: "Dasselbe Wort, aber pp statt pf.",
+            }
+        explanation: Wörter, Laute und Grammatik unterscheiden die Regionen.
+      - type: single-choice
+        id: laut-unterschied
+        text: "„Water“ und „Wasser“: Worin unterscheiden sie sich?"
+        options:
+          - { text: "im Laut", correct: true, info: "Es ist dasselbe Wort mit einem anderen Laut in der Mitte." }
+          - { text: "in der Bedeutung", correct: false, info: "Beide meinen dieselbe Flüssigkeit." }
+          - { text: "in der Grammatik", correct: false, info: "Am Satzbau ändert sich nichts." }
+        explanation: Das Niederdeutsche hat an dieser Stelle ein t behalten, das Hochdeutsche hat ss.
+      - type: true-false
+        id: dialekt-falsch
+        text: "Wer „der Paul“ sagt, macht in seiner Gegend einen Fehler."
+        answer: false
+        explanation: In der gesprochenen Sprache der Mitte und des Südens ist der Artikel vor Vornamen üblich.
+      - type: text
+        text: Als Nächstes ordnest du ganze Sätze zwischen Dialekt und Standardsprache ein.

@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Dialekt
 summary: Woran erkennst du einen Dialekt, und wann passt er?
-pages: [standard]
+pages: [wiederholung, merkmale, standard]
