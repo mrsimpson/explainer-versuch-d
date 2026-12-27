@@ -104,5 +104,13 @@ blocks:
         text: "Wer „der Paul“ sagt, macht in seiner Gegend einen Fehler."
         answer: false
         explanation: In der gesprochenen Sprache der Mitte und des Südens ist der Artikel vor Vornamen üblich.
+      - type: matching
+        id: laut-zuordnen
+        text: Ordne jeder niederdeutschen Form die Form der Standardsprache zu.
+        pairs:
+          - { left: Water, right: Wasser }
+          - { left: Appel, right: Apfel }
+          - { left: maken, right: machen }
+        explanation: "Dieselben Wörter, andere Laute: t für ss, pp für pf, k für ch."
       - type: text
         text: Als Nächstes ordnest du ganze Sätze zwischen Dialekt und Standardsprache ein.

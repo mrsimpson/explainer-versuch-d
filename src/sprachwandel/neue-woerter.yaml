@@ -153,5 +153,13 @@ blocks:
         text: "Ordne von alt nach neu, wann das Wort ins Deutsche kam."
         items: [Fenster, Büro, Smartphone]
         explanation: "„Fenster“ kam im frühen Mittelalter, „Büro“ um 1700, „Smartphone“ erst mit dem Gerät."
+      - type: matching
+        id: kurzformen
+        text: Ordne jeder Kurzform das lange Wort zu.
+        pairs:
+          - { left: Uni, right: Universität }
+          - { left: Kripo, right: Kriminalpolizei }
+          - { left: Limo, right: Limonade }
+        explanation: Sprachökonomie kürzt häufige, lange Wörter.
       - type: text
         text: "Nicht nur Wörter ändern sich. Auf der nächsten Seite geht es um Formen und Sätze."
