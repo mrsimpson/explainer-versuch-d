@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/kommunikationsmodell
+scope: "Wiederholung: Sender, Nachricht, Empfänger."
+blocks:
+  - type: text
+    text: "**Kommunikationsmodell:** Ein **Sender** schickt eine **Nachricht** an einen **Empfänger**. Ein Missverständnis entsteht, wenn der Empfänger sie anders versteht, als sie gemeint war."
+  - type: self-test
+    question: "A sagt „Es zieht“, B macht nichts. A wollte, dass B das Fenster schließt. Was ist passiert?"
+    options:
+      - {
+          text: "B hat die Nachricht anders verstanden, als sie gemeint war.",
+          correct: true,
+          info: "B hörte eine Feststellung, A meinte eine Bitte.",
+        }
+      - { text: "A hat nichts gesendet.", correct: false, info: "A hat gesprochen: Eine Nachricht gab es." }

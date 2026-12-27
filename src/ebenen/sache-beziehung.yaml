@@ -1,0 +1,112 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sache und Beziehung
+competencies: [sach-und-beziehungsebene]
+scope: "Jede Äußerung hat eine Sachebene (worum es geht) und eine Beziehungsebene (wie die beiden zueinander stehen). Signale der Beziehungsebene sind Ton, Wörter wie schon wieder, Anrede und Körpersprache."
+blocks:
+  - type: section
+    id: einstieg
+    title: Es geht doch nur um Licht
+    blocks:
+      - type: text
+        text: "Abends zu Hause: „Du hast schon wieder das Licht angelassen.“ Es geht um eine Lampe. Warum klingt das nach Streit?"
+  - type: section
+    id: ebenen
+    title: Zwei Ebenen
+    blocks:
+      - type: text
+        text: "Auf der **Sachebene** steht, worum es geht: Das Licht brennt. Auf der **Beziehungsebene** steht, wie die beiden zueinander stehen: Ich ärgere mich über dich."
+      - type: table
+        caption: Signale der Beziehungsebene
+        header: [Signal, Beispiel]
+        rows:
+          - ["Wörter", "„schon wieder“, „immer“"]
+          - ["Anrede", "„mein Lieber“"]
+          - ["Ton", "genervt, freundlich"]
+          - ["Körper", "verschränkte Arme"]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: zwei-ebenen
+        component: ZweiEbenen
+        props:
+          tasks:
+            - situation: "Abends zu Hause, mit genervtem Ton."
+              aeusserung: "Du hast schon wieder das Licht angelassen."
+              sach: ["Das Licht brennt.", "Die Lampe ist kaputt.", "Strom ist teurer geworden."]
+              beziehung:
+                [
+                  "Ich ärgere mich, du bist nachlässig.",
+                  "Ich bin dir dankbar.",
+                  "Ich brauche deine Hilfe beim Lampenwechsel.",
+                ]
+              signal: "„schon wieder“"
+            - situation: "Gruppenarbeit. Jemand kommt spät, du verschränkst die Arme."
+              aeusserung: "Aha, du bist also auch schon da."
+              sach: ["Du bist jetzt da.", "Die Arbeit ist fertig.", "Du hast nichts vorbereitet."]
+              beziehung:
+                [
+                  "Ich finde dein Spätkommen rücksichtslos.",
+                  "Ich freue mich sehr, dich zu sehen.",
+                  "Ich will, dass du die Gruppe leitest.",
+                ]
+              signal: "„auch schon“ und die verschränkten Arme"
+            - situation: "Nach dem Spiel. Die Trainerin lächelt."
+              aeusserung: "Na, mein Lieber, das Tor hast du ja prima gemacht."
+              sach: ["Du hast ein Tor geschossen.", "Das Spiel ist verloren.", "Du sollst öfter trainieren."]
+              beziehung:
+                [
+                  "Ich freue mich mit dir und bin dir zugewandt.",
+                  "Ich halte dich für überheblich.",
+                  "Ich bin enttäuscht von dir.",
+                ]
+              signal: "das Lächeln und „mein Lieber“"
+            - situation: "Am Küchentisch, mit lauter, genervter Stimme."
+              aeusserung: "Kannst du vielleicht einmal zuhören?"
+              sach:
+                [
+                  "Ich möchte, dass du zuhörst.",
+                  "Ich frage, ob du gut hören kannst.",
+                  "Ich habe dich nicht verstanden.",
+                ]
+              beziehung:
+                [
+                  "Ich fühle mich von dir übergangen.",
+                  "Ich vertraue dir ganz besonders.",
+                  "Du bist für mich eine Autorität.",
+                ]
+              signal: "„vielleicht einmal“ und der laute Ton"
+        examples:
+          accepted:
+            - { answer: { sach: 0, beziehung: 0 } }
+          rejected:
+            - { answer: { sach: 0, beziehung: 1 } }
+      - type: matching
+        id: signal-art
+        text: Ordne jedem Beispiel die Art des Signals zu.
+        pairs:
+          - { left: "„Nie machst du das!“", right: "Wort" }
+          - { left: "Augen verdrehen", right: "Körpersprache" }
+          - { left: "ein leiser, kalter Tonfall", right: "Ton" }
+          - { left: "„Herr Professor“ zum Bruder", right: "Anrede" }
+        explanation: Die Beziehungsebene steckt oft nicht in der Sache, sondern in diesen Signalen.
+      - type: single-choice
+        id: nur-sache
+        text: "Welche Fassung bleibt am nächsten bei der Sache?"
+        options:
+          - { text: "„Im Flur brennt noch Licht.“", correct: true, info: "Nur was man nachsehen kann, ohne Vorwurf." }
+          - {
+              text: "„Du lässt auch immer das Licht an.“",
+              correct: false,
+              info: "„immer“ und „du“ machen daraus einen Vorwurf.",
+            }
+          - { text: "„Typisch du, wieder das Licht.“", correct: false, info: "„Typisch“ bewertet die Person." }
+        explanation: Wer nur die Sache nennt, lässt die Beziehung weniger leiden.
+      - type: true-false
+        id: nur-worte
+        text: "Die Beziehungsebene steckt nur in den Wörtern."
+        answer: false
+        explanation: "Auch Ton, Gesicht und Körperhaltung tragen sie."
+      - type: text
+        text: Als Nächstes geht es darum, was in einem Streit eigentlich verhandelt wird.

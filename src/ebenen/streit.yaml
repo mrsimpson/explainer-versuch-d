@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Streit verstehen
+competencies: [sach-und-beziehungsebene]
+scope: "Ein Gespräch wird gestört, wenn die eine Person die Sache meint und die andere auf der Beziehungsebene hört. Ein Vorwurf lässt sich so umschreiben, dass die Sache bleibt."
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Heizung
+    blocks:
+      - type: text
+        text: "A: „Die Heizung ist an.“ B: „Du gönnst mir auch gar nichts!“ Haben die beiden über dasselbe gesprochen?"
+  - type: section
+    id: stoerung
+    title: Wo die Störung entsteht
+    blocks:
+      - type: text
+        text: "Eine **Störung** entsteht, wenn jemand auf einer anderen Ebene antwortet, als der andere meinte. A nennt vielleicht nur die Sache, B hört einen Vorwurf. Oder A meint einen Vorwurf und versteckt ihn hinter der Sache."
+      - type: example
+        title: Die Sache retten
+        blocks:
+          - type: text
+            text: "Vorwurf: „Nie räumst du auf.“ Besser: „Auf dem Tisch liegen deine Sachen. Ich brauche ihn gleich, kannst du sie wegräumen?“"
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: ebenen-regler
+        component: Regler
+        props:
+          modus: einordnen
+          links: Sachebene
+          rechts: Beziehungsebene
+          mitte: beides
+          tasks:
+            - aeusserung: "Der Bus fährt um 7:40 Uhr, nicht um 7:45 Uhr."
+              stufen: [1]
+              merkmale:
+                - { text: "eine Angabe, die man nachprüfen kann", da: true, warum: "Die Uhrzeit steht im Fahrplan." }
+                - { text: "Wörter wie „immer“ oder „nie“", da: false, warum: "Es steht kein solches Wort da." }
+                - { text: "Bewertung der Person", da: false, warum: "Über die Person sagt der Satz nichts." }
+              erklaerung: "Es geht nur um die Sache."
+            - aeusserung: "Immer weißt du alles besser."
+              stufen: [5]
+              merkmale:
+                - { text: "Wörter wie „immer“ oder „nie“", da: true, warum: "„immer“ verallgemeinert." }
+                - { text: "Bewertung der Person", da: true, warum: "Der Satz sagt, wie du bist." }
+                - { text: "eine Angabe, die man nachprüfen kann", da: false, warum: "Nichts lässt sich nachschlagen." }
+              erklaerung: "Es geht um die Beziehung, nicht um eine Sache."
+            - aeusserung: "Du hast die Folien nicht geschickt. Nie kann man sich auf dich verlassen."
+              stufen: [3, 4]
+              merkmale:
+                - {
+                    text: "eine Angabe, die man nachprüfen kann",
+                    da: true,
+                    warum: "Ob die Folien da sind, kann man sehen.",
+                  }
+                - { text: "Wörter wie „immer“ oder „nie“", da: true, warum: "„Nie“ verallgemeinert." }
+                - { text: "freundliche Anrede", da: false, warum: "Eine Anrede fehlt." }
+              erklaerung: "Erst die Sache, dann ein Vorwurf an die Person: Die Beziehung überwiegt."
+            - aeusserung: "Im Plan steht, dass du heute spülst."
+              stufen: [1, 2]
+              merkmale:
+                - { text: "eine Angabe, die man nachprüfen kann", da: true, warum: "Der Plan lässt sich ansehen." }
+                - { text: "Wörter wie „immer“ oder „nie“", da: false, warum: "Kein solches Wort." }
+              erklaerung: "Vor allem die Sache. Der Ton könnte mehr verraten."
+        examples:
+          accepted:
+            - { answer: { stufe: 1, merkmale: [0] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 5, merkmale: [0] }, seed: 1 }
+      - type: single-choice
+        id: heizung
+        text: "A meinte nur die Sache: „Die Heizung ist an.“ Was ist bei B passiert?"
+        options:
+          - {
+              text: "B hat auf der Beziehungsebene einen Vorwurf gehört.",
+              correct: true,
+              info: "B antwortet auf etwas, das A nicht gesagt hat.",
+            }
+          - {
+              text: "B hat die Sache nicht gehört.",
+              correct: false,
+              info: "B hat den Satz gehört, ihn aber anders verstanden.",
+            }
+          - { text: "B hat A sachlich korrigiert.", correct: false, info: "B nennt keine Angabe über die Heizung." }
+        explanation: "Hilfreich ist nachzufragen: „Meinst du, ich soll sie ausmachen?“"
+      - type: ordering
+        id: klaeren
+        text: "Ordne die Schritte, um eine Störung zu klären."
+        items:
+          - "Nachfragen, wie es gemeint war"
+          - "Sagen, was man selbst verstanden hat"
+          - "Sich über die Sache verständigen"
+        explanation: "Erst klären, wie es gemeint war, dann was man gehört hat, dann die Sache."
+        examples:
+          accepted:
+            - [0, 1, 2]
+      - type: open-task
+        id: vorwurf-umschreiben
+        task: "Schreibe so um, dass die Sache bleibt und die Beziehung nicht leidet: „Du hast schon wieder das Licht angelassen, typisch!“"
+        points:
+          - { text: "Die Sache steht da: Das Licht brennt.", source: "/ebenen/sache-beziehung/#ebenen" }
+          - {
+              text: "„schon wieder“, „immer“ und „typisch“ kommen nicht vor.",
+              source: "/ebenen/sache-beziehung/#ebenen",
+            }
+          - { text: "Du äußerst eine Bitte oder sagst, was du brauchst.", source: "/ebenen/streit/#stoerung" }
+        solution: "Zum Beispiel: „Im Flur brennt noch Licht. Kannst du es ausmachen, wenn du gehst?“"

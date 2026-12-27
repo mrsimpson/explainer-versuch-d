@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sache und Beziehung
+summary: Warum wird aus einem Satz über das Licht ein Streit?
+pages: [wiederholung, sache-beziehung, streit]
