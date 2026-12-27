@@ -54,11 +54,14 @@ export function unanswered(_props: Props, _lang: string): string {
   return "Wähle auf beiden Ebenen eine Deutung.";
 }
 
+/** Der Text mit genau einem Satzzeichen am Ende. */
+const satz = (text = "") => (/[.!?]“?$/.test(text) ? text : `${text}.`);
+
 export function describe(task: Task, _props: Props, _lang: string): { task: string; solution: string } {
   const liste = (texte: string[], ordnung: number[]) => ordnung.map((i) => texte[i]).join(" / ");
   return {
     task: `${task.situation} „${task.aeusserung}“ **Sachebene:** ${liste(task.sach, task.sachOrdnung)}. **Beziehungsebene:** ${liste(task.beziehung, task.beziehungOrdnung)}.`,
-    solution: `Sachebene: ${task.sach[0]}. Beziehungsebene: ${task.beziehung[0]}. Signal: ${task.signal}`,
+    solution: `Sachebene: ${satz(task.sach[0])} Beziehungsebene: ${satz(task.beziehung[0])} Signal: ${satz(task.signal)}`,
   };
 }
 

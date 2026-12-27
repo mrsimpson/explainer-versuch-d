@@ -102,7 +102,7 @@ blocks:
       - type: categorization
         id: fach-merkmale
         text: "Welches Merkmal der Fachsprache zeigt das Beispiel?"
-        criterion: "Merkmal: sprachliches Mittel"
+        criterion: "sprachliches Mittel"
         categories: [Fachwort, lange Zusammensetzung, Passiv]
         items:
           - {

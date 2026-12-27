@@ -35,7 +35,7 @@ blocks:
       - type: categorization
         id: ursache-sortieren
         text: Welche Ursache passt am besten?
-        criterion: "Merkmal: Ursache des neuen Wortes"
+        criterion: "Ursache des neuen Wortes"
         categories: [Kontakt mit anderen Sprachen, Kürzen, Internet und Handy]
         items:
           - {
@@ -151,8 +151,8 @@ blocks:
       - type: ordering
         id: woerter-alter
         text: "Ordne von alt nach neu, wann das Wort ins Deutsche kam."
-        items: [Fenster, Büro, Smartphone]
-        explanation: "„Fenster“ kam im frühen Mittelalter, „Büro“ um 1700, „Smartphone“ erst mit dem Gerät."
+        items: [Fenster, Büro, App]
+        explanation: "„Fenster“ kam im frühen Mittelalter, „Büro“ um 1700, „App“ erst mit dem Smartphone."
       - type: matching
         id: kurzformen
         text: Ordne jeder Kurzform das lange Wort zu.

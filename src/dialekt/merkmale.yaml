@@ -51,7 +51,7 @@ blocks:
       - type: categorization
         id: merkmal-art
         text: Welche Art von Merkmal ist das?
-        criterion: "Merkmal: Art"
+        criterion: "Art"
         categories: [Wort, Laut, Grammatik]
         items:
           - {

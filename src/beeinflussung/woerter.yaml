@@ -94,7 +94,7 @@ blocks:
       - type: categorization
         id: schlagwoerter
         text: "Wie wirkt das Wort, wenn es allein dasteht?"
-        criterion: "Merkmal: Klang ohne Begründung"
+        criterion: "Klang ohne Begründung"
         categories: [klingt gut, klingt schlecht, beschreibt nur]
         items:
           - {

@@ -89,10 +89,10 @@ blocks:
         id: klaeren
         text: "Ordne die Schritte, um eine Störung zu klären."
         items:
-          - "Nachfragen, wie es gemeint war"
-          - "Sagen, was man selbst verstanden hat"
-          - "Sich über die Sache verständigen"
-        explanation: "Erst klären, wie es gemeint war, dann was man gehört hat, dann die Sache."
+          - "Frag nach"
+          - "Sag, was du hörst"
+          - "Klärt die Sache"
+        explanation: "Erst fragen, wie es gemeint war, dann sagen, was man gehört hat, dann über die Sache reden."
         examples:
           accepted:
             - [0, 1, 2]

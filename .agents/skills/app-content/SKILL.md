@@ -28,7 +28,8 @@ Schulformen. Kein Lehrplan. Wo der Auftrag und eine Quelle auseinandergehen, gil
 
 - Jede Lernseite: `einstieg` (Situation und Fund), Erklärung (ein Gedanke), `uebung` (mindestens vier Aufgaben, nicht
   alle gleicher Art, mindestens eine Frage oder generierte Aufgabe), Abschluss mit einem Satz zum nächsten Schritt.
-- Wiederholungsseite: `recap`, kurzer Text mit den Namen der Bausteine, ein bis zwei `self-test`.
+- Wiederholungsseite: `recap`, kurzer Text mit den Namen der Bausteine, ein bis zwei `self-test`. Kapitel `abwertung`
+  hat keine: Seine Voraussetzung (`manipulation-durch-sprache`) übt die App selbst in Kapitel 5.
 - Höchstens 350 Wörter Lesetext und 350 Wörter Aufgaben und Rückmeldungen je Seite.
 - Keine Rahmengeschichte: kurze Äußerungen und Textausschnitte.
 - `scope` steht in `app.yaml` und auf jeder Seite (nötig wegen offener Aufgaben).
@@ -44,9 +45,13 @@ Schulformen. Kein Lehrplan. Wo der Auftrag und eine Quelle auseinandergehen, gil
 ## Exercise patterns
 
 - **Regler** (`Regler.vue`, `Regler.ts`): Äußerung auf Stufe 1–5 setzen und Merkmale ankreuzen; Aufgaben als `tasks` in
-  der Seite (`modus: einordnen`, `fassung`, `reihe`). Beispiel: `dialekt/standard`, id `dialekt-regler`.
-- **StilRegler**, **StilUmformen** (`stil.ts`): generiert aus Bauplänen; Beispiel `stil/verbal-nominal`.
-- **Beeinflussung** (`Beeinflussung.ts`): neutrale Aussage plus 0–3 Mittel; Stufe = 1 + Gewichte (höchstens 5).
+  der Seite (`modus: einordnen`, `fassung`, `reihe`). Beispiele: `dialekt/standard` (einordnen), `abwertung/genau` (fassung).
+- **StilRegler**, **StilUmformen** (`Stil.ts`): generiert aus Bauplänen; Beispiel `stil/verbal-nominal`.
+- **Beeinflussung** (`Beeinflussung.vue`, `Beeinflussung.ts`): neutrale Aussage zu fünf erfundenen Themen plus 0–3
+  Mittel (Schlagwort, beschönigendes Wort, Verallgemeinerung je +1; suggestive und rhetorische Frage +2); Stufe = 1 +
+  Gewichte, höchstens 5. Das Kind wählt Stufe und Mittel oder „keines“. Die Gewichte stehen auch in der Tabelle auf
+  `beeinflussung/saetze`: beides zusammen ändern.
+- **ReglerLeiste**: die fünf Stufen, von allen Reglern benutzt. `Zufall.ts`: fester Zufall je Aufgabennummer.
 - **Wortnetz** (`Wortnetz.vue`, `Wortnetz.ts`): `modus: verbinden` oder `steckbrief`; Steckbrieffelder `ursache`
   (Sprachkontakt, neue Sache oder Technik, Sprachökonomie, digitale Kommunikation, Wandel der Norm) und `wertung`
   (aufwertend, neutral, abwertend); bei Wertung nennt die Rückmeldung das Synonym mit anderer Wertung.
@@ -55,7 +60,7 @@ Schulformen. Kein Lehrplan. Wo der Auftrag und eine Quelle auseinandergehen, gil
 
 ## Figures
 
-Keine Bilder. Ein Zitat (Brüder Grimm), Tabellen, die Komponenten. Farben nur aus den Variablen der Laufzeit; jede
+Keine Bilder. Zitate, Tabellen, die Komponenten. Farben nur aus den Variablen der Laufzeit; jede
 Auswahl hat neben der Farbe ein zweites Zeichen.
 
 ## Sources

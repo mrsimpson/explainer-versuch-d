@@ -35,7 +35,7 @@ blocks:
       - type: categorization
         id: muster-sortieren
         text: "Alle Sätze sind erfunden, und keiner stimmt. Welches Muster steckt darin?"
-        criterion: "Merkmal: Art der Herabsetzung"
+        criterion: "Art der Herabsetzung"
         categories: [Verallgemeinerung, Klischee, abwertende Bezeichnung, Witz auf Kosten einer Gruppe]
         items:
           - {

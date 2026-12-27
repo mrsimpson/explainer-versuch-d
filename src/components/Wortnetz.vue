@@ -94,13 +94,14 @@ const wert = (event: Event) => (event.target as HTMLSelectElement).value;
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
-  flex: 1 1 8rem;
+  flex: 1 1 10rem;
   max-width: 14rem;
   padding: 0.5rem;
   border: 1px solid var(--page-border);
   border-radius: 0.5rem;
   background: var(--page-surface);
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .wortnetz-reihe select {
