@@ -9,6 +9,8 @@ blocks:
     blocks:
       - type: text
         text: "Deine Oma sagt am Telefon: „I hob koa Zeit.“ In der Schülerzeitung stünde: „Ich habe keine Zeit.“ Beides ist richtig. Aber nicht beides passt überall."
+      - type: text
+        text: "**Merkmale** einer Region sind Wörter, Laute oder Formen, die nur in manchen Gegenden üblich sind: „ned“ für „nicht“, „dat“ für „das“, „Semmel“ oder „Weckle“ für Brötchen, oder ein Artikel vor dem Vornamen („der Paul“)."
       - type: table
         caption: Drei Sprachformen
         header: [Form, "Beispiel und Merkmale"]
@@ -17,9 +19,7 @@ blocks:
           - ["Regionale Umgangssprache", "„Ich hab keine Zeit, gell?“ Fast Standard, mit wenigen Merkmalen wie „gell“."]
           - ["Standardsprache", "„Ich habe keine Zeit.“ Keine Merkmale einer Region."]
       - type: text
-        text: "**Merkmale** einer Region sind Wörter, Laute oder Formen, die nur in manchen Gegenden üblich sind. Je mehr davon ein Satz hat, desto näher liegt er beim Dialekt. Die drei Formen gehen ineinander über. Dialekt zeigt **Herkunft und Nähe**. Standardsprache versteht man überall, wo Deutsch gesprochen wird."
-      - type: text
-        text: "**Niederdeutsche** Dialekte (Platt) spricht man im Norden. Dort heißt „ich“ zum Beispiel „ik“. Im Alltag sprichst du vielleicht regionale Umgangssprache: Alltagssprache mit ein paar Merkmalen deiner Region."
+        text: "Je mehr Merkmale ein Satz hat, desto näher liegt er beim Dialekt. Die drei Formen gehen ineinander über. Dialekt zeigt **Herkunft und Nähe**. Standardsprache versteht man überall, wo Deutsch gesprochen wird. Die Dialekte im Norden heißen **Niederdeutsch** oder Platt, dort sagt man „ik“ für „ich“."
   - type: section
     id: uebung
     title: Übung
@@ -60,7 +60,7 @@ blocks:
               merkmale:
                 - { text: "„ik“ statt „ich“", da: true, warum: "„ik“ ist eine niederdeutsche Form für „ich“." }
                 - { text: "„dat“ statt „das“", da: true, warum: "„dat“ ist eine nördliche Form für „das“." }
-                - { text: "„-le“ am Wortende", da: false, warum: "Keines der Wörter hat die Endung „-le“." }
+                - { text: "Endung „-le“ wie in „Weckle“", da: false, warum: "Keines der Wörter hat die Endung „-le“." }
               erklaerung: "Niederdeutsch aus dem Norden: Dialekt."
             - aeusserung: "Paul kauft Brötchen."
               stufen: [5]
@@ -135,4 +135,4 @@ blocks:
             }
         solution: "Zum Beispiel: „Anna holt noch schnell Brötchen.“ Dabei geht verloren, dass der Satz zeigt, woher jemand kommt, und dass er vertraut klingt."
       - type: text
-        text: Nicht nur die Region verändert, wie ein Satz klingt. Als Nächstes geht es darum, ob eine Handlung im Verb oder im Nomen steckt.
+        text: Nicht nur die Region verändert, wie ein Satz klingt. Im nächsten Kapitel „Stil und Fachsprache“ geht es darum, ob eine Handlung im Verb oder im Nomen steckt.

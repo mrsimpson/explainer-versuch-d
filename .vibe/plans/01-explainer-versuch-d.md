@@ -120,6 +120,11 @@ und `plan done` hätte die nächste Aufgabe dort (Selbsteinschätzung) abgehakt,
 - „in dem Walde“: Einschätzung des Prüfers ohne Nachschlagewerk; Frage auf die Endung -e verengt.
 - Keine durchgehende Geschichte: Auftrag sieht kurze Äußerungen vor.
 
+*Zweiter Learner Check der Musterseite (nach der Änderung am Regler):* Geändert: Merkmale (auch Artikel vor Vornamen,
+„dat“, „Semmel“, „Weckle“) stehen jetzt vor der Tabelle; Wiederholung gestrichen; Übergang nennt das nächste Kapitel.
+Offen: wann genau Stufe 2 oder 4 gilt (mehrere werden angenommen); der Haken bleibt am gewählten Knopf stehen, auch
+wenn die Antwort falsch ist; einige Fragen sind ohne die Seite lösbar; Standardrückmeldung bei Richtig/Falsch.
+
 
 ## Explore
 
