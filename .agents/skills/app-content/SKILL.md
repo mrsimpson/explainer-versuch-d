@@ -5,59 +5,73 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Sprache und Wirkung“, Deutsch, Richtstufe 9–10, Strang `deutsch/sprache`. Leitfrage: „Was macht Sprache – und
+was macht sie mit uns?“ Bauauftrag: `AUFTRAG.md`.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Orientierung ist die Lernlandkarte (https://lernapps.net/apps/map/deutsch.json, Strang `sprache`), Jahrgang 9–10, alle
+Schulformen. Kein Lehrplan. Wo der Auftrag und eine Quelle auseinandergehen, gilt die Quelle (siehe „Rules learned“).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel (Ordner) | Seite (Datei) | Kompetenz |
+|---|---|---|
+| `sprachwandel` | `wiederholung`, `neue-woerter`, `neue-formen` | `sprachwandel`; Wiederholung `erbwort-lehnwort-fremdwort`, `bedeutungswandel` |
+| `dialekt` | `wiederholung`, `merkmale`, `standard` | `dialekt`; Wiederholung `standard-und-bildungssprache` |
+| `stil` | `wiederholung`, `verbal-nominal`, `fachsprache` | `nominalstil-und-verbalstil`, `fachsprache`; Wiederholung `nominalisierung-grossschreiben` |
+| `ebenen` | `wiederholung`, `sache-beziehung`, `streit` | `sach-und-beziehungsebene`; Wiederholung `kommunikationsmodell` |
+| `beeinflussung` | `wiederholung`, `woerter`, `saetze` | `manipulation-durch-sprache`; Wiederholung `nachricht-und-kommentar`, `rhetorische-figuren` |
+| `abwertung` | `muster`, `genau` | `diskriminierende-sprache` |
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Jede Lernseite: `einstieg` (Situation und Fund), Erklärung (ein Gedanke), `uebung` (mindestens vier Aufgaben, nicht
+  alle gleicher Art, mindestens eine Frage oder generierte Aufgabe), Abschluss mit einem Satz zum nächsten Schritt.
+- Wiederholungsseite: `recap`, kurzer Text mit den Namen der Bausteine, ein bis zwei `self-test`.
+- Höchstens 350 Wörter Lesetext und 350 Wörter Aufgaben und Rückmeldungen je Seite.
+- Keine Rahmengeschichte: kurze Äußerungen und Textausschnitte.
+- `scope` steht in `app.yaml` und auf jeder Seite (nötig wegen offener Aufgaben).
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Du-Anrede. „Äußerung“, „Regler“, „Stufe“, „Merkmal“, „Wortnetz“, „Steckbrief“, „Ursache“, „Wertung“.
+- „Verbalstil“, „Nominalstil“, „Fachsprache“, „Sachebene“, „Beziehungsebene“, „regionale Umgangssprache“.
+- Dialekt ist nie „falsch“ oder lustig. Keine abwertende Bezeichnung für echte Gruppen ausschreiben; Beispiele in
+  Kapitel 6 nur mit erfundenen Gruppen (FC Wolkenkuckucksheim, Klasse 9c, Planet Zork). Ein Klischee steht nie ohne den
+  Hinweis, dass es eines ist.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- **Regler** (`Regler.vue`, `Regler.ts`): Äußerung auf Stufe 1–5 setzen und Merkmale ankreuzen; Aufgaben als `tasks` in
+  der Seite (`modus: einordnen`, `fassung`, `reihe`). Beispiel: `dialekt/standard`, id `dialekt-regler`.
+- **StilRegler**, **StilUmformen** (`stil.ts`): generiert aus Bauplänen; Beispiel `stil/verbal-nominal`.
+- **Beeinflussung** (`Beeinflussung.ts`): neutrale Aussage plus 0–3 Mittel; Stufe = 1 + Gewichte (höchstens 5).
+- **Wortnetz** (`Wortnetz.vue`, `Wortnetz.ts`): `modus: verbinden` oder `steckbrief`; Steckbrieffelder `ursache`
+  (Sprachkontakt, neue Sache oder Technik, Sprachökonomie, digitale Kommunikation, Wandel der Norm) und `wertung`
+  (aufwertend, neutral, abwertend); bei Wertung nennt die Rückmeldung das Synonym mit anderer Wertung.
+- **ZweiEbenen** (`ZweiEbenen.vue`): Äußerung, je Ebene eine von drei Deutungen; die Rückmeldung zeigt das Signal.
+- Standardblöcke: Auswahl, Richtig/Falsch, Zuordnen, Kategorien, Reihenfolge, offene Aufgabe mit Prüfpunkten.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Keine Bilder. Ein Zitat (Brüder Grimm), Tabellen, die Komponenten. Farben nur aus den Variablen der Laufzeit; jede
+Auswahl hat neben der Farbe ein zweites Zeichen.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Geprüft an DWDS (mit Pfeifer), Duden online, Atlas zur deutschen Alltagssprache, Wikipedia (Lautverschiebung,
+Benrather Linie, Niederdeutsch), Wikisource (Froschkönig 1857, gemeinfrei). Sie stehen in `src/app.yaml` unter
+`sources`. Ungeprüft: die Mundartschreibung der Beispielsätze.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Kompetenz aus der Karte wählen, Voraussetzungen prüfen (sonst Wiederholungsseite).
+2. Ordner unter `src/` mit `chapter.yaml` und Seiten; in `src/app.yaml` unter `chapters` eintragen.
+3. Übungen nach den Mustern oben; jedes Komponenten-Beispiel (`examples`) eintragen.
+4. `scope` je Seite; `npx --no -- lernapps check`; commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- „wegen“ mit Dativ nicht pauschal „umgangssprachlich“ nennen: Laut Duden ist er gesprochen Standard, geschrieben
+  umgangssprachlich.
