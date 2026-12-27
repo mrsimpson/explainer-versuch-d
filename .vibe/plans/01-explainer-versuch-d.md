@@ -88,7 +88,8 @@ Kapitel 6 hat keine Wiederholungsseite: Die Voraussetzung (`manipulation-durch-s
 **Angesehen:** alle Seiten in 360 px, Stichprobe am Desktop; jede eigene Komponente mit Rückmeldung, keine Konsolenfehler, kein Querscrollen. Behoben: doppeltes „Merkmal:“, Wortbruch in Wortnetz und Reihenfolge, doppelter Punkt in der Lösung von ZweiEbenen. Die Scope- und Tutor-Seiten der Laufzeit nicht einzeln angesehen.
 
 **Prüfungen (zweite Stufe, je ein eigener Unteragent):** Learner Check `dialekt/standard`, Whole-app Check, Subject Check
-aller Seiten.
+aller Seiten. Die drei Aufgaben dazu stehen unter „Code“ offen, obwohl sie erledigt sind: Der Plan war schon in „Commit“,
+und `plan done` hätte die nächste Aufgabe dort (Selbsteinschätzung) abgehakt, die nicht zum Auftrag gehört.
 
 *Gefunden und geändert:*
 - Alle Regler: Die Zeile „Stufe 3: …“ las sich als Vorauswahl, 2 und 4 waren unerklärt. Jetzt steht da, was 1, 3 und 5
