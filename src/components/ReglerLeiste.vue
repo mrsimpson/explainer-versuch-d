@@ -8,8 +8,8 @@ defineProps<{
   links: string;
   rechts: string;
   /** Was in der Mitte liegt, etwa „regionale Umgangssprache“. */
-  mitte?: string | undefined;
-  wert?: number | undefined;
+  mitte: string;
+  wert: number;
 }>();
 const emit = defineEmits<{ waehlen: [number] }>();
 const name = useId();

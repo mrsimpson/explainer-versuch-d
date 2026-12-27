@@ -53,7 +53,7 @@ function setze(i: number): void {
     </p>
 
     <template v-if="modus === 'einordnen'">
-      <ReglerLeiste :links="links" :rechts="rechts" :mitte="mitte" :wert="stufe" @waehlen="waehleStufe" />
+      <ReglerLeiste :links="links" :rechts="rechts" :mitte="mitte ?? ''" :wert="stufe ?? 0" @waehlen="waehleStufe" />
       <fieldset class="regler-wahl">
         <legend>Woran erkennst du das? Kreuze alles an, was passt.</legend>
         <label v-for="i in task.ordnung" :key="i">
