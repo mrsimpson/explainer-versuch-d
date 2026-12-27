@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Diskriminierende Sprache
+summary: Wann setzt Sprache Menschen herab, und wie sagt man es genau?
+pages: [muster, genau]

@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 2
-failedChecks: { checks-pass: 3 }
+prePushFailures: 3
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: explainer-versuch-d, first version
@@ -226,7 +226,7 @@ Kapitel 6 hat keine Wiederholungsseite: Die Voraussetzung (`manipulation-durch-s
 - [x] Kapitel 3 Stil und Fachsprache: stil.ts, StilRegler, StilUmformen, Test mit vielen Seeds
 - [x] Kapitel 4 Zwei Ebenen: ZweiEbenen, Sache und Beziehung, Streit verstehen
 - [x] Kapitel 5 Beeinflussung: Beeinflussung (generiert), Wertung im Wortnetz
-- [ ] Kapitel 6 Diskriminierende Sprache: Muster erkennen, Genau statt abwertend
+- [x] Kapitel 6 Diskriminierende Sprache: Muster erkennen, Genau statt abwertend
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

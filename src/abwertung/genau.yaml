@@ -1,0 +1,140 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Genau statt abwertend
+competencies: [diskriminierende-sprache]
+scope: "Bezeichnungen werten: neutral, aufwertend, abwertend. Kritik lässt sich genau sagen: ein Mensch, eine beobachtbare Sache, ein Zeitpunkt, ohne alle, immer, typisch und ohne abwertende Bezeichnung."
+blocks:
+  - type: section
+    id: einstieg
+    title: Ärger ohne Herabsetzung
+    blocks:
+      - type: text
+        text: "Du wartest, und jemand aus der 9c kommt zu spät. Ärgern darfst du dich. Aber was sagst du?"
+  - type: section
+    id: mittel
+    title: So sagst du es genau
+    blocks:
+      - type: table
+        caption: Pauschal oder genau
+        header: [Pauschal, Genau]
+        rows:
+          - ["„Die sind immer zu spät.“", "„Ben kam heute zehn Minuten später.“"]
+          - ["„Typisch 9c.“", "„Beim Aufbau fehlten gestern zwei Stühle.“"]
+      - type: note
+        title: Drei Fragen
+        blocks:
+          - type: text
+            text: "**Wer** genau? **Was** hast du gesehen oder gehört? **Wann**?"
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: bezeichnung-netz
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          tasks:
+            - kern: Fan
+              netz:
+                - { wort: Anhänger, verbindung: [Synonym] }
+                - { wort: Krawallbruder, verbindung: ["keine davon"] }
+              feld: wertung
+              loesung: [neutral]
+              hinweis: "„Fan“ und „Krawallbruder“ können dieselbe Person meinen. Nur eines der Wörter beschimpft sie."
+              erklaerung: "„Fan“ sagt nur, dass jemand etwas sehr mag."
+            - kern: Krawallbruder
+              netz:
+                - { wort: Fan, verbindung: ["keine davon"] }
+                - { wort: Störenfried, verbindung: [Synonym] }
+              feld: wertung
+              loesung: [abwertend]
+              hinweis: "Vergleiche mit „Fan“: Das Wort kann dieselbe Person meinen, ohne sie zu beschimpfen."
+              erklaerung: "Das Wort macht aus einem Menschen einen Störer."
+            - kern: Sternengast
+              netz:
+                - { wort: Zork-Bewohner, verbindung: [Synonym] }
+                - { wort: Schraubenzähler, verbindung: ["keine davon"] }
+              feld: wertung
+              loesung: [aufwertend]
+              hinweis: "„Sternengast“ und „Zork-Bewohner“ meinen dasselbe. „Gast“ und „Stern“ klingen feierlich."
+              erklaerung: "Das Wort schmückt aus."
+            - kern: Zork-Bewohner
+              netz:
+                - { wort: Sternengast, verbindung: [Synonym] }
+                - { wort: Schraubenzähler, verbindung: ["keine davon"] }
+              feld: wertung
+              loesung: [neutral]
+              hinweis: "„Zork-Bewohner“ und „Schraubenzähler“ sollen dieselben meinen. Nur eines sagt bloß, wo sie wohnen."
+              erklaerung: "Das Wort nennt nur den Wohnort."
+            - kern: Schraubenzähler
+              netz:
+                - { wort: Zork-Bewohner, verbindung: ["keine davon"] }
+                - { wort: Erbsenzähler, verbindung: ["keine davon"] }
+              feld: wertung
+              loesung: [abwertend]
+              hinweis: "Vergleiche mit „Zork-Bewohner“: Welches Wort macht sich lustig?"
+              erklaerung: "Das Wort macht sich über eine ganze Gruppe lustig."
+        examples:
+          accepted:
+            - { answer: { wahl: neutral }, seed: 1 }
+          rejected:
+            - { answer: { wahl: abwertend }, seed: 1 }
+      - type: vue-component
+        id: fassung-regler
+        component: Regler
+        props:
+          modus: fassung
+          links: sachlich
+          rechts: abwertend
+          tasks:
+            - aeusserung: "Das Zimmer der 9c wurde nicht aufgeräumt."
+              ziel: 1
+              fassungen:
+                - { text: "Im Raum der 9c standen heute nach der Pause die Stühle quer.", stufe: 1 }
+                - { text: "Die 9c räumt mal wieder nicht auf.", stufe: 3 }
+                - { text: "Die aus der 9c sind eben Schmutzfinken.", stufe: 5 }
+              erklaerung: "Ort, Zeit und Beobachtung, ohne Urteil über Menschen."
+            - aeusserung: "Beim Spiel war es laut."
+              ziel: 5
+              fassungen:
+                - { text: "Nach dem Tor haben einige Fans laut getrommelt.", stufe: 1 }
+                - { text: "Diese Fans sind ganz schön anstrengend.", stufe: 3 }
+                - { text: "Das Krawallpack kann nichts als lärmen.", stufe: 5 }
+              erklaerung: "Ein Schimpfname für alle und „nichts als“."
+        examples:
+          accepted:
+            - { answer: { wahl: 0 }, seed: 1 }
+          rejected:
+            - { answer: { wahl: 2 }, seed: 1 }
+      - type: single-choice
+        id: genaueste-kritik
+        text: "Welche Kritik ist genau?"
+        options:
+          - { text: "„Lea hat am Montag das Buch nicht zurückgegeben.“", correct: true, info: "Wer, was, wann." }
+          - { text: "„Auf Lea ist nie Verlass.“", correct: false, info: "„nie“ urteilt über den ganzen Menschen." }
+          - {
+              text: "„Typisch für die aus ihrer Klasse.“",
+              correct: false,
+              info: "Aus einer Sache wird ein Urteil über eine Gruppe.",
+            }
+        explanation: Genaue Kritik lässt sich prüfen und beantworten.
+      - type: multiple-choice
+        id: streich-woerter
+        text: "Welche Wörter machen aus einer Kritik ein Pauschalurteil?"
+        options:
+          - { text: "alle", correct: true, info: "Schließt jeden Menschen der Gruppe ein." }
+          - { text: "immer", correct: true, info: "Lässt keine Ausnahme zu." }
+          - { text: "typisch", correct: true, info: "Macht aus einem Fall eine Eigenschaft der Gruppe." }
+          - { text: "gestern", correct: false, info: "Nennt nur den Zeitpunkt und macht genauer." }
+        explanation: Genaue Kritik nennt den einzelnen Fall.
+      - type: open-task
+        id: genau-umschreiben
+        task: "Schreibe „Die aus der 9c sind alle unzuverlässig.“ so um, dass es um einen Menschen und eine Sache geht. Erfinde, was passiert ist."
+        points:
+          - { text: "Du nennst einen Menschen, keine Gruppe.", source: "/abwertung/genau/#mittel" }
+          - { text: "Du nennst eine beobachtbare Sache und wann sie war.", source: "/abwertung/genau/#mittel" }
+          - { text: "„alle“, „immer“ und „typisch“ fehlen.", source: "/abwertung/muster/#mittel" }
+          - { text: "Du benutzt keine abwertende Bezeichnung.", source: "/abwertung/muster/#mittel" }
+        solution: "Zum Beispiel: „Ben aus der 9c wollte am Freitag den Ball mitbringen und hat ihn vergessen.“"
+      - type: text
+        text: "**Zurück zur Frage vom Anfang:** Sprache ändert sich, zeigt Herkunft und Fach, trennt Sache und Beziehung. Sie kann lenken und verletzen. Wer ihre Mittel kennt, kann wählen."

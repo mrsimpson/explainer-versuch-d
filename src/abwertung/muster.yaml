@@ -1,0 +1,189 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Muster erkennen
+competencies: [diskriminierende-sprache]
+scope: "Vier Muster abwertender Sprache: Verallgemeinerung über eine Gruppe, Klischee, abwertende Bezeichnung, Witz auf Kosten einer Gruppe. Prüffrage: Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe? Geübt wird nur an erfundenen Gruppen."
+blocks:
+  - type: section
+    id: einstieg
+    title: Nur ein Satz?
+    blocks:
+      - type: text
+        text: "Mira aus der 9c hört auf dem Flur: „Ach, die 9c. Die sind alle faul.“ Mira hat gestern drei Stunden gelernt. Warum trifft der Satz auch sie?"
+  - type: section
+    id: mittel
+    title: Vier Muster
+    blocks:
+      - type: table
+        caption: Vier Muster mit erfundenen Gruppen
+        header: [Muster, Daran erkennst du es]
+        rows:
+          - ["Verallgemeinerung", "„alle“, „immer“, „die sind“"]
+          - ["Klischee", "ein festes Bild von einer Gruppe"]
+          - ["abwertende Bezeichnung", "ein Name, der herabsetzt"]
+          - ["Witz auf Kosten einer Gruppe", "gelacht wird über alle, die dazugehören"]
+      - type: note
+        title: Die Prüffrage
+        blocks:
+          - type: text
+            text: "Frag dich: **Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?** Fast immer lautet die Antwort: Nein."
+      - type: text
+        text: "Nicht nur Schimpfwörter verletzen. Für manche Gruppen gibt es auch Wörter, die sehr tief verletzen. Die schreiben wir hier nicht aus."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: categorization
+        id: muster-sortieren
+        text: "Alle Sätze sind erfunden, und keiner stimmt. Welches Muster steckt darin?"
+        criterion: "Merkmal: Art der Herabsetzung"
+        categories: [Verallgemeinerung, Klischee, abwertende Bezeichnung, Witz auf Kosten einer Gruppe]
+        items:
+          - {
+              text: "„Die aus der 9c sind alle faul.“",
+              category: Verallgemeinerung,
+              hint: "Über wie viele wird geurteilt?",
+              reason: "„alle“ spricht über jeden Menschen der Klasse.",
+            }
+          - {
+              text: "„Ein Zork? Trägt bestimmt eine dicke Brille und redet nur über Raumschiffe.“",
+              category: Klischee,
+              hint: "Welches Bild wird erwartet?",
+              reason: "Ein festes Bild, das angeblich zu jedem vom Planeten Zork passt. Das ist ein Klischee und stimmt nicht.",
+            }
+          - {
+              text: "„Da kommt die Krawalltruppe vom FC Wolkenkuckucksheim.“",
+              category: abwertende Bezeichnung,
+              hint: "Wie werden die Menschen genannt?",
+              reason: "„Krawalltruppe“ nennt die Fans so, als wären sie alle Störer.",
+            }
+          - {
+              text: "„Wie viele Zorks braucht man für eine Glühbirne? Alle, weil keiner es kapiert.“",
+              category: Witz auf Kosten einer Gruppe,
+              hint: "Worüber soll gelacht werden?",
+              reason: "Gelacht wird darüber, dass angeblich alle Zorks dumm sind.",
+            }
+          - {
+              text: "„Die Leute vom Planeten Zork lügen immer.“",
+              category: Verallgemeinerung,
+              hint: "Über wie viele wird geurteilt?",
+              reason: "„immer“ und „die Leute“ sprechen über jeden von ihnen.",
+            }
+          - {
+              text: "„In der 9c sitzen doch lauter Träumer mit Kopfhörern.“",
+              category: Klischee,
+              hint: "Welches Bild wird erwartet?",
+              reason: "Ein festes Bild von der Klasse, das so nicht stimmt. Das ist ein Klischee.",
+            }
+          - {
+              text: "„Die Sternenspinner sind wieder gelandet.“",
+              category: abwertende Bezeichnung,
+              hint: "Wie werden die Menschen genannt?",
+              reason: "„Spinner“ setzt alle vom Planeten Zork herab.",
+            }
+          - {
+              text: "„Was macht ein Fan vom FC Wolkenkuckucksheim mit einem Buch? Er sucht den Einschaltknopf.“",
+              category: Witz auf Kosten einer Gruppe,
+              hint: "Worüber soll gelacht werden?",
+              reason: "Der Witz stellt alle Fans als dumm dar.",
+            }
+        explanation: In allen Fällen zählt nur die Gruppe, nicht der einzelne Mensch.
+      - type: vue-component
+        id: herabsetzen-regler
+        component: Regler
+        props:
+          modus: einordnen
+          links: sachlich
+          rechts: abwertend
+          tasks:
+            - aeusserung: "Mira aus der 9c hat die Hausaufgabe heute nicht dabei."
+              stufen: [1]
+              merkmale:
+                - {
+                    text: "ein bestimmter Mensch, eine Sache",
+                    da: true,
+                    warum: "Genannt werden Mira und die Hausaufgabe von heute.",
+                  }
+                - { text: "Urteil über eine ganze Gruppe", da: false, warum: "„aus der 9c“ sagt nur, wo Mira ist." }
+                - { text: "abwertendes Wort", da: false, warum: "Kein Wort setzt Mira herab." }
+              erklaerung: "Beschrieben, nicht bewertet."
+            - aeusserung: "Die 9c vergisst oft etwas."
+              stufen: [2, 3]
+              merkmale:
+                - {
+                    text: "Urteil über eine ganze Gruppe",
+                    da: true,
+                    warum: "Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?",
+                  }
+                - { text: "abwertendes Wort", da: false, warum: "„vergisst“ beschreibt, ohne zu beschimpfen." }
+                - { text: "„nie“ oder „alle“", da: false, warum: "Es steht „oft“ da, nicht „alle“." }
+              erklaerung: "Schon pauschal, aber noch vorsichtig."
+            - aeusserung: "Die aus der 9c kriegen doch nie was hin."
+              stufen: [4, 5]
+              merkmale:
+                - {
+                    text: "Urteil über eine ganze Gruppe",
+                    da: true,
+                    warum: "Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?",
+                  }
+                - { text: "„nie“ oder „alle“", da: true, warum: "„nie“ lässt keine Ausnahme zu." }
+                - { text: "genaue Beobachtung", da: false, warum: "Es wird keine Sache und kein Zeitpunkt genannt." }
+              erklaerung: "Pauschal und herablassend: „die aus der 9c“."
+            - aeusserung: "Fans vom FC Wolkenkuckucksheim sind halt Krawallbrüder."
+              stufen: [5]
+              merkmale:
+                - {
+                    text: "Urteil über eine ganze Gruppe",
+                    da: true,
+                    warum: "Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?",
+                  }
+                - { text: "abwertendes Wort", da: true, warum: "„Krawallbrüder“ beschimpft." }
+                - { text: "genaue Beobachtung", da: false, warum: "Kein Ereignis wird genannt." }
+              erklaerung: "Abwertendes Wort für alle Fans."
+        examples:
+          accepted:
+            - { answer: { stufe: 1, merkmale: [0] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 5, merkmale: [0] }, seed: 1 }
+      - type: single-choice
+        id: person-oder-gruppe
+        text: "Welcher Satz spricht über einen Menschen und eine Sache?"
+        options:
+          - {
+              text: "„Jonas vom FC Wolkenkuckucksheim hat beim Spiel laut gepfiffen.“",
+              correct: true,
+              info: "Ein Mensch, eine Handlung, ein Anlass.",
+            }
+          - {
+              text: "„Die Wolkenkuckucksheimer pfeifen ja immer.“",
+              correct: false,
+              info: "Gilt das für jeden einzelnen Menschen dieser Gruppe?",
+            }
+          - { text: "„Typisch Wolkenkuckucksheim.“", correct: false, info: "„typisch“ schiebt eine Sache allen zu." }
+        explanation: Wer genau spricht, nennt Person und Sache.
+      - type: true-false
+        id: nur-schimpfwoerter
+        text: "Nur Schimpfwörter können jemanden herabsetzen."
+        answer: false
+        explanation: "Auch „Die sind alle so“ setzt herab, ganz ohne Schimpfwort."
+      - type: single-choice
+        id: warum-witz
+        text: "„War doch nur ein Witz!“ Was bleibt trotzdem wahr?"
+        options:
+          - {
+              text: "Der Witz wiederholt ein abwertendes Bild von der Gruppe.",
+              correct: true,
+              info: "Das Lachen macht das Bild nicht ungesagt.",
+            }
+          - {
+              text: "Ein Witz kann nie jemanden treffen.",
+              correct: false,
+              info: "Wer zur Gruppe gehört, hört auch den Spott über sich.",
+            }
+          - {
+              text: "Nur wer laut lacht, ist gemeint.",
+              correct: false,
+              info: "Gemeint ist die Gruppe, über die der Witz spricht.",
+            }
+        explanation: Auch im Spaß zählt, was über Menschen gesagt wird.
+      - type: text
+        text: "Wie sagt man dasselbe Ärgernis, ohne eine Gruppe herabzusetzen? Das übst du auf der nächsten Seite."
