@@ -1,32 +1,5 @@
-# skills:start
-/.agents/skills/lernapps-app
-/.agents/skills/lernapps-audio
-/.agents/skills/lernapps-cli
-/.agents/skills/lernapps-commit
-/.agents/skills/lernapps-content-growth
-/.agents/skills/lernapps-content-questions
-/.agents/skills/lernapps-content-research
-/.agents/skills/lernapps-exercise-patterns
-/.agents/skills/lernapps-explainer
-/.agents/skills/lernapps-explainer-design
-/.agents/skills/lernapps-explainer-self-assessment
-/.agents/skills/lernapps-github
-/.agents/skills/lernapps-learner-check
-/.agents/skills/lernapps-listing
-/.agents/skills/lernapps-map-assignment
-/.claude/skills/lernapps-app
-/.claude/skills/lernapps-audio
-/.claude/skills/lernapps-cli
-/.claude/skills/lernapps-commit
-/.claude/skills/lernapps-content-growth
-/.claude/skills/lernapps-content-questions
-/.claude/skills/lernapps-content-research
-/.claude/skills/lernapps-exercise-patterns
-/.claude/skills/lernapps-explainer
-/.claude/skills/lernapps-explainer-design
-/.claude/skills/lernapps-explainer-self-assessment
-/.claude/skills/lernapps-github
-/.claude/skills/lernapps-learner-check
-/.claude/skills/lernapps-listing
-/.claude/skills/lernapps-map-assignment
-# skills:end
+node_modules/
+dist/
+_site/
+test-results/
+playwright-report/
