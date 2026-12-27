@@ -48,8 +48,8 @@ Schulformen. Kein Lehrplan. Wo der Auftrag und eine Quelle auseinandergehen, gil
   der Seite (`modus: einordnen`, `fassung`, `reihe`). Beispiele: `dialekt/standard` (einordnen), `abwertung/genau` (fassung).
 - **StilRegler**, **StilUmformen** (`Stil.ts`): generiert aus Bauplänen; Beispiel `stil/verbal-nominal`.
 - **Beeinflussung** (`Beeinflussung.vue`, `Beeinflussung.ts`): neutrale Aussage zu fünf erfundenen Themen plus 0–3
-  Mittel (Schlagwort, beschönigendes Wort, Verallgemeinerung je +1; suggestive und rhetorische Frage +2); Stufe = 1 +
-  Gewichte, höchstens 5. Das Kind wählt Stufe und Mittel oder „keines“. Die Gewichte stehen auch in der Tabelle auf
+  Mittel (Schlagwort, beschönigendes Wort, Verallgemeinerung je +1; lenkende Frage, suggestiv oder rhetorisch, +2);
+  Stufe = 1 + Gewichte, höchstens 5. Das Kind wählt Stufe und Mittel oder „keines“. Die Gewichte stehen auch in der Tabelle auf
   `beeinflussung/saetze`: beides zusammen ändern.
 - **ReglerLeiste**: die fünf Stufen, von allen Reglern benutzt. `Zufall.ts`: fester Zufall je Aufgabennummer.
 - **Wortnetz** (`Wortnetz.vue`, `Wortnetz.ts`): `modus: verbinden` oder `steckbrief`; Steckbrieffelder `ursache`
@@ -80,3 +80,9 @@ Benrather Linie, Niederdeutsch), Wikisource (Froschkönig 1857, gemeinfrei). Sie
 
 - „wegen“ mit Dativ nicht pauschal „umgangssprachlich“ nennen: Laut Duden ist er gesprochen Standard, geschrieben
   umgangssprachlich.
+- Keine zwei Antwortmöglichkeiten, die sich nicht sicher trennen lassen (suggestive/rhetorische Frage als getrennte
+  Kreuze). Bei Kategorien jedes Beispiel so wählen, dass nur ein Muster auffällt.
+- Dieselbe Sache heißt auf allen Seiten gleich (Ursachen für Wörter, Namen der Mittel und Signale).
+- Was eine Aufgabe abfragt, steht vorher auf der Seite (Schritte, Begriffe wie „niederdeutsch“).
+- Ein Beispiel aus Erklärung oder Tabelle kommt nicht wortgleich als Aufgabe wieder.
+- Bei Wortkarten alle richtigen Reihenfolgen eintragen (Verb an zweiter Stelle).

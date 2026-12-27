@@ -17,7 +17,7 @@ const name = useId();
 
 <template>
   <fieldset class="regler-leiste">
-    <legend>Wo liegt die Äußerung?</legend>
+    <legend>Wo liegt die Äußerung auf dem Regler?</legend>
     <div class="regler-pole" aria-hidden="true">
       <span>← {{ links }}</span>
       <span class="regler-pol-rechts">{{ rechts }} →</span>
@@ -35,7 +35,10 @@ const name = useId();
         <span aria-hidden="true">{{ wert === stufe ? `✓ ${stufe}` : stufe }}</span>
       </label>
     </div>
-    <p v-if="mitte" class="regler-mitte">Stufe 3: {{ mitte }}</p>
+    <p class="regler-mitte">
+      1 heißt {{ links }}, 5 heißt {{ rechts }}<template v-if="mitte">, 3 heißt {{ mitte }}</template
+      >. Die anderen Zahlen liegen dazwischen.
+    </p>
   </fieldset>
 </template>
 

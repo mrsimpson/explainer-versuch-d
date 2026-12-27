@@ -1,23 +1,25 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Dialekt und Standardsprache
 competencies: [dialekt]
-scope: "Zwischen Dialekt und Standardsprache liegt die regionale Umgangssprache. Dialekt zeigt Herkunft und Nähe. Standardsprache versteht man überall."
+scope: "Zwischen Dialekt und Standardsprache liegt die regionale Umgangssprache. Merkmale einer Region sind Wörter, Laute oder Formen, die nur in manchen Gegenden üblich sind. Niederdeutsche Dialekte (Platt) spricht man im Norden. Dialekt zeigt Herkunft und Nähe, Standardsprache versteht man überall."
 blocks:
   - type: section
     id: einstieg
     title: Wo passt was?
     blocks:
       - type: text
-        text: "Deine Oma sagt am Telefon: „I hob des ned gsehn.“ In der Schülerzeitung stünde: „Ich habe das nicht gesehen.“ Beides ist richtig. Aber nicht beides passt überall."
+        text: "Deine Oma sagt am Telefon: „I hob koa Zeit.“ In der Schülerzeitung stünde: „Ich habe keine Zeit.“ Beides ist richtig. Aber nicht beides passt überall."
       - type: table
-        caption: Drei Stufen, ein Satz
-        header: [Stufe, Beispiel]
+        caption: Drei Sprachformen
+        header: [Form, "Beispiel und Merkmale"]
         rows:
-          - ["Dialekt", "„I hob des ned gsehn.“"]
-          - ["Regionale Umgangssprache", "„Ich hab das nicht gesehen, gell?“"]
-          - ["Standardsprache", "„Ich habe das nicht gesehen.“"]
+          - ["Dialekt", "„I hob koa Zeit.“ Viele Laute und Wörter sind anders: „i“, „hob“, „koa“."]
+          - ["Regionale Umgangssprache", "„Ich hab keine Zeit, gell?“ Fast Standard, mit wenigen Merkmalen wie „gell“."]
+          - ["Standardsprache", "„Ich habe keine Zeit.“ Keine Merkmale einer Region."]
       - type: text
-        text: "Die Übergänge sind fließend. Je mehr Merkmale eine Äußerung aus einer Region hat, desto näher liegt sie beim Dialekt. Dialekt zeigt **Herkunft und Nähe**. Standardsprache versteht man im ganzen Sprachraum."
+        text: "**Merkmale** einer Region sind Wörter, Laute oder Formen, die nur in manchen Gegenden üblich sind. Je mehr davon ein Satz hat, desto näher liegt er beim Dialekt. Die drei Formen gehen ineinander über. Dialekt zeigt **Herkunft und Nähe**. Standardsprache versteht man überall, wo Deutsch gesprochen wird."
+      - type: text
+        text: "**Niederdeutsche** Dialekte (Platt) spricht man im Norden. Dort heißt „ich“ zum Beispiel „ik“. Im Alltag sprichst du vielleicht regionale Umgangssprache: Alltagssprache mit ein paar Merkmalen deiner Region."
   - type: section
     id: uebung
     title: Übung
@@ -123,14 +125,14 @@ blocks:
         explanation: Ein Dialekt hat eigene Wörter, Laute und Regeln. Er ist eine eigene Form der Sprache.
       - type: open-task
         id: umschreiben-standard
-        task: "Schreibe für die Schülerzeitung um: „Der Paul holt noch schnell Weckle.“ Erkläre in einem Satz, was dabei verloren geht."
+        task: "Schreibe für die Schülerzeitung um: „Die Anna holt noch schnell Semmeln.“ Erkläre in einem Satz, was dabei verloren geht."
         points:
-          - { text: "Vor „Paul“ steht kein Artikel.", source: "/dialekt/standard/#einstieg" }
-          - { text: "Statt „Weckle“ steht „Brötchen“.", source: "/dialekt/standard/#einstieg" }
+          - { text: "Vor „Anna“ steht kein Artikel.", source: "/dialekt/merkmale/#merkmale" }
+          - { text: "Statt „Semmeln“ steht „Brötchen“.", source: "/dialekt/merkmale/#einstieg" }
           - {
               text: "Du nennst, was verloren geht: etwa der Klang der Region oder die Nähe.",
               source: "/dialekt/standard/#einstieg",
             }
-        solution: "Zum Beispiel: „Paul holt noch schnell Brötchen.“ Dabei geht verloren, dass der Satz zeigt, woher jemand kommt, und dass er vertraut klingt."
+        solution: "Zum Beispiel: „Anna holt noch schnell Brötchen.“ Dabei geht verloren, dass der Satz zeigt, woher jemand kommt, und dass er vertraut klingt."
       - type: text
-        text: Als Nächstes geht es um zwei andere Stile, den Verbalstil und den Nominalstil.
+        text: Nicht nur die Region verändert, wie ein Satz klingt. Als Nächstes geht es darum, ob eine Handlung im Verb oder im Nomen steckt.

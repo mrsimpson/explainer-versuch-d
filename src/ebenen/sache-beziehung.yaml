@@ -22,7 +22,7 @@ blocks:
           - ["Wörter", "„schon wieder“, „immer“"]
           - ["Anrede", "„mein Lieber“"]
           - ["Ton", "genervt, freundlich"]
-          - ["Körper", "verschränkte Arme"]
+          - ["Körpersprache", "verschränkte Arme"]
   - type: section
     id: uebung
     title: Übung
@@ -64,12 +64,7 @@ blocks:
               signal: "das Lächeln und „mein Lieber“"
             - situation: "Am Küchentisch, mit lauter, genervter Stimme."
               aeusserung: "Kannst du vielleicht einmal zuhören?"
-              sach:
-                [
-                  "Ich möchte, dass du zuhörst.",
-                  "Ich frage, ob du gut hören kannst.",
-                  "Ich habe dich nicht verstanden.",
-                ]
+              sach: ["Es geht ums Zuhören.", "Es geht um deine Ohren.", "Es geht um die Lautstärke."]
               beziehung:
                 [
                   "Ich fühle mich von dir übergangen.",

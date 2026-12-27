@@ -65,6 +65,8 @@ export const BAUPLAENE: Bauplan[] = [
     nominalFolgen: [
       [0, 1, 2, 3, 4, 5],
       [4, 5, 3, 0, 1, 2],
+      [4, 3, 0, 1, 2, 5],
+      [0, 1, 2, 3, 5, 4],
     ],
     verbalTeile: ["nachdem", "der Kühlschrank", "auf dem Dach", "gelandet war", "begrüßten ihn", "die Möwen"],
     verbalFolgen: [[0, 1, 2, 3, 4, 5]],
@@ -106,6 +108,8 @@ export const BAUPLAENE: Bauplan[] = [
     nominalFolgen: [
       [0, 1, 2, 3, 4, 5],
       [3, 4, 5, 2, 0, 1],
+      [3, 4, 2, 0, 1, 5],
+      [0, 1, 2, 5, 3, 4],
     ],
     verbalTeile: ["bevor", "das Konzert", "begann", "prüfte", "die Band", "die Mikrofone"],
     verbalFolgen: [
@@ -171,6 +175,7 @@ export const BAUPLAENE: Bauplan[] = [
     nominalFolgen: [
       [0, 1, 2, 3, 4],
       [3, 2, 4, 0, 1],
+      [3, 2, 0, 1, 4],
     ],
     verbalTeile: ["bevor", "die Gäste", "ankamen", "deckte", "Ali", "den Tisch"],
     verbalFolgen: [
@@ -200,6 +205,7 @@ export const BAUPLAENE: Bauplan[] = [
     nominalFolgen: [
       [0, 1, 2, 3, 4, 5],
       [4, 3, 5, 0, 1, 2],
+      [4, 3, 0, 1, 2, 5],
     ],
     verbalTeile: [
       "nachdem",

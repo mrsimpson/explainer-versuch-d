@@ -21,7 +21,7 @@ blocks:
           - ["sie molk", "sie melkte"]
           - ["wegen des Regens", "wegen dem Regen"]
       - type: text
-        text: "Nach **wegen** steht geschrieben der Genitiv. Gesprochen ist auch der Dativ Standardsprache; geschrieben wirkt er umgangssprachlich. Auch Regeln ändern sich: Seit 1996 schreibt man „dass“ statt „daß“, und als Anrede sagt man „Frau“ statt „Fräulein“. Das ist **Wandel der Norm**."
+        text: "Nach **wegen** steht geschrieben der Genitiv. Gesprochen gehört auch der Dativ zur Standardsprache, der gemeinsamen Sprache aller Gegenden. Geschrieben wirkt er umgangssprachlich, also wie locker gesprochen. Auch Regeln ändern sich: Seit der Rechtschreibreform von 1998 schreibt man „dass“ statt „daß“, und als Anrede sagt man „Frau“ statt „Fräulein“. Das ist **Wandel der Norm**."
       - type: quote
         text: "In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön, aber die jüngste war so schön, daß die Sonne selber, die doch so vieles gesehen hat, sich verwunderte so oft sie ihr ins Gesicht schien. Nahe bei dem Schlosse des Königs lag ein großer dunkler Wald, und in dem Walde unter einer alten Linde war ein Brunnen."
         origin: { author: Brüder Grimm, work: "Der Froschkönig oder der eiserne Heinrich", year: 1857 }
@@ -36,22 +36,26 @@ blocks:
         text: "Ordne jeder Stelle aus dem Märchen die heutige Form zu."
         pairs:
           - { left: "daß", right: "dass" }
-          - { left: "in dem Walde", right: "im Wald" }
-          - { left: "dessen Töchter waren alle schön", right: "dessen Töchter alle schön waren" }
-          - { left: "wo das Wünschen noch geholfen hat", right: "als das Wünschen noch half" }
-        explanation: Schreibung, Endungen, Satzbau und Zeitform haben sich verändert.
+          - { left: "in dem Walde", right: "in dem Wald" }
+          - { left: "so oft sie ihr ins Gesicht schien", right: "sooft sie ihr ins Gesicht schien" }
+          - { left: "In den alten Zeiten, wo", right: "In den alten Zeiten, als" }
+        explanation: Schreibung, Endungen und Wortgebrauch haben sich verändert.
       - type: single-choice
         id: im-wald
-        text: "Warum sagt man heute meist „im Wald“ statt „in dem Walde“?"
+        text: "Warum sagt man heute meist „im Wald“ und nicht mehr „im Walde“?"
         options:
-          - { text: "Man spart Silben und wird trotzdem verstanden.", correct: true, info: "Das ist Sprachökonomie." }
+          - {
+              text: "Ohne das -e spart man eine Silbe und wird trotzdem verstanden.",
+              correct: true,
+              info: "Das ist Sprachökonomie.",
+            }
           - { text: "„Walde“ war schon immer falsch.", correct: false, info: "Die Endung -e war damals üblich." }
           - {
               text: "Ein englisches Wort hat „Walde“ ersetzt.",
               correct: false,
               info: "„Wald“ ist geblieben, nur die Form ist kürzer.",
             }
-        explanation: "Die Dativ-Endung -e ist weitgehend verschwunden, „in dem“ zieht sich zu „im“ zusammen."
+        explanation: "Die Dativ-Endung -e ist weitgehend verschwunden."
       - type: multiple-choice
         id: wegen-standard
         text: "Welche Sätze sind in einem Sachtext in Ordnung?"
@@ -104,7 +108,7 @@ blocks:
               source: "/sprachwandel/neue-formen/#grammatik",
             }
           - {
-              text: "Zu jeder Stelle steht ein Grund: Norm der Rechtschreibung, Kürzen oder Satzbau.",
+              text: "Zu jeder Stelle steht ein Grund: neue Rechtschreibung, Kürzen oder anderer Wortgebrauch.",
               source: "/sprachwandel/neue-formen/#grammatik",
             }
-        solution: "Zum Beispiel: „daß“ heißt heute „dass“ (neue Rechtschreibung, Norm). „in dem Walde“ heißt „im Wald“ (kürzer). „dessen Töchter waren alle schön“ heißt „dessen Töchter alle schön waren“: Heute steht das Verb im Nebensatz am Ende."
+        solution: "Zum Beispiel: „daß“ heißt heute „dass“ (neue Rechtschreibung, Norm). „in dem Walde“ heißt „in dem Wald“ (Endung weggefallen). „wo“ heißt hier „als“ (anderer Wortgebrauch)."

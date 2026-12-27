@@ -3,9 +3,9 @@ import { aeusserung, check, generate, solution, stufeVon, THEMEN, wrong } from "
 
 test("Gewichte: ohne Mittel Stufe 1, lenkende Frage zwei Stufen, höchstens 5", () => {
   expect(stufeVon([])).toBe(1);
-  expect(stufeVon(["suggestiv"])).toBe(3);
-  expect(stufeVon(["schlagwort", "verallgemeinerung", "rhetorisch"])).toBe(5);
-  expect(aeusserung(THEMEN[4]!, ["suggestiv"])).toContain("ohne Sonnenbrille");
+  expect(stufeVon(["frage"])).toBe(3);
+  expect(stufeVon(["schlagwort", "verallgemeinerung", "frage"])).toBe(5);
+  expect(aeusserung(THEMEN[4]!, ["frage"])).toContain("ohne Sonnenbrille");
 });
 
 test("über viele Nummern: Lösung richtig, falsche Antwort falsch, null bis drei Mittel", () => {

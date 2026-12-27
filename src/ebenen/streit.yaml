@@ -14,7 +14,7 @@ blocks:
     title: Wo die Störung entsteht
     blocks:
       - type: text
-        text: "Eine **Störung** entsteht, wenn jemand auf einer anderen Ebene antwortet, als der andere meinte. A nennt vielleicht nur die Sache, B hört einen Vorwurf. Oder A meint einen Vorwurf und versteckt ihn hinter der Sache."
+        text: "Eine **Störung** entsteht, wenn jemand auf einer anderen Ebene antwortet, als der andere meinte. A nennt vielleicht nur die Sache, B hört einen Vorwurf. Oder A meint einen Vorwurf und versteckt ihn hinter der Sache. So klärt ihr das: Erst **nachfragen**, wie es gemeint war. Dann **sagen, was du verstanden hast**. Dann **die Sache klären**."
       - type: example
         title: Die Sache retten
         blocks:
@@ -98,12 +98,14 @@ blocks:
             - [0, 1, 2]
       - type: open-task
         id: vorwurf-umschreiben
-        task: "Schreibe so um, dass die Sache bleibt und die Beziehung nicht leidet: „Du hast schon wieder das Licht angelassen, typisch!“"
+        task: "Schreibe so um, dass die Sache bleibt und die Beziehung nicht leidet: „Du hast schon wieder mein Ladekabel genommen, typisch!“"
         points:
-          - { text: "Die Sache steht da: Das Licht brennt.", source: "/ebenen/sache-beziehung/#ebenen" }
+          - { text: "Die Sache steht da: Es geht um das Ladekabel.", source: "/ebenen/sache-beziehung/#ebenen" }
           - {
               text: "„schon wieder“, „immer“ und „typisch“ kommen nicht vor.",
               source: "/ebenen/sache-beziehung/#ebenen",
             }
           - { text: "Du äußerst eine Bitte oder sagst, was du brauchst.", source: "/ebenen/streit/#stoerung" }
-        solution: "Zum Beispiel: „Im Flur brennt noch Licht. Kannst du es ausmachen, wenn du gehst?“"
+        solution: "Zum Beispiel: „Mein Ladekabel liegt bei dir. Ich brauche es gleich, gibst du es mir zurück?“"
+      - type: text
+        text: "Wie ein Satz wirkt, lässt sich auch gezielt nutzen. Als Nächstes geht es um Sprache, die lenkt."

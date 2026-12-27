@@ -27,7 +27,7 @@ blocks:
         title: Ein Wort, zwei Ursachen
         blocks:
           - type: text
-            text: "„Smartphone“ kam aus dem Englischen **und** benennt ein neues Gerät. Manchmal wirken zwei Ursachen zusammen."
+            text: "„Smartphone“ kam aus dem Englischen **und** benennt ein neues Gerät. Manchmal wirken zwei Ursachen zusammen. Auf der nächsten Seite kommt noch der **Wandel der Norm** dazu: Eine Regel ändert sich."
   - type: section
     id: uebung
     title: Übung
@@ -36,42 +36,42 @@ blocks:
         id: ursache-sortieren
         text: Welche Ursache passt am besten?
         criterion: "Ursache des neuen Wortes"
-        categories: [Kontakt mit anderen Sprachen, Kürzen, Internet und Handy]
+        categories: [Sprachkontakt, Sprachökonomie, digitale Kommunikation]
         items:
           - {
               text: "Büro (französisch „bureau“)",
-              category: Kontakt mit anderen Sprachen,
+              category: Sprachkontakt,
               hint: "Woher kommt das Wort in der Klammer?",
               reason: "Aus dem Französischen.",
             }
           - {
               text: "Kita (Kindertagesstätte)",
-              category: Kürzen,
+              category: Sprachökonomie,
               hint: "Vergleiche die Länge mit dem Wort in der Klammer.",
               reason: "Die Kurzform spart Silben.",
             }
           - {
               text: "Akku (Akkumulator)",
-              category: Kürzen,
+              category: Sprachökonomie,
               hint: "Vergleiche die Länge mit dem Wort in der Klammer.",
               reason: "Die Kurzform spart Silben.",
             }
           - {
               text: "chillen (englisch „to chill“)",
-              category: Kontakt mit anderen Sprachen,
+              category: Sprachkontakt,
               hint: "Woher kommt das Wort in der Klammer?",
               reason: "Aus dem Englischen.",
             }
           - text: "liken (Zustimmung in sozialen Netzwerken)"
-            category: Internet und Handy
+            category: digitale Kommunikation
             hint: "Wo tut man das?"
             reason: "Die Handlung gibt es erst in sozialen Netzwerken."
-            alsoAccepted:
-              [{ category: Kontakt mit anderen Sprachen, reason: "„liken“ kommt auch vom englischen „to like“." }]
+            alsoAccepted: [{ category: Sprachkontakt, reason: "„liken“ kommt auch vom englischen „to like“." }]
           - text: "googeln"
-            category: Internet und Handy
+            category: digitale Kommunikation
             hint: "Wo tut man das?"
-            reason: "Das Verb kommt vom Namen einer Suchmaschine."
+            reason: "Das tut man nur im Internet."
+            alsoAccepted: [{ category: Sprachkontakt, reason: "Der Name „Google“ kommt aus dem Englischen." }]
         explanation: Oft gibt das Herkunftswort den entscheidenden Hinweis.
       - type: vue-component
         id: woerter-steckbrief
@@ -89,9 +89,9 @@ blocks:
                 - { wann: "Latein:", was: "fenestra (Öffnung in der Wand)" }
                 - { wann: "um 1000:", was: "althochdeutsch fenstar" }
                 - { wann: "heute:", was: "Fenster" }
-              loesung: [Sprachkontakt]
+              loesung: [Sprachkontakt, "neue Sache oder Technik"]
               hinweis: "Kam das Wort von außen? Gab es die Sache vorher nicht? Ist es kürzer geworden? Schau auf den Anfang der Zeitleiste."
-              erklaerung: "Das Wort kommt aus dem Lateinischen. Die Germanen übernahmen es mit dem römischen Bauen."
+              erklaerung: "Das Wort kommt aus dem Lateinischen, und die Germanen übernahmen es mit dem römischen Bauen. Beide Antworten gelten."
             - kern: Kita
               netz:
                 - { wort: Kindertagesstätte, verbindung: [Synonym] }
@@ -150,7 +150,7 @@ blocks:
         explanation: Sprache passt sich dem an, was Menschen sagen wollen.
       - type: ordering
         id: woerter-alter
-        text: "Ordne von alt nach neu, wann das Wort ins Deutsche kam."
+        text: "Ordne von alt nach neu, wann das Wort ins Deutsche kam. Tipp: Fenster bauten schon die Römer, Apps gibt es erst mit Computern und Handys."
         items: [Fenster, Büro, App]
         explanation: "„Fenster“ kam im frühen Mittelalter, „Büro“ um 1700, „App“ erst mit dem Smartphone."
       - type: matching
@@ -162,4 +162,4 @@ blocks:
           - { left: Limo, right: Limonade }
         explanation: Sprachökonomie kürzt häufige, lange Wörter.
       - type: text
-        text: "Nicht nur Wörter ändern sich. Auf der nächsten Seite geht es um Formen und Sätze."
+        text: "Nicht nur Wörter ändern sich. Auf der nächsten Seite geht es um Formen und Regeln."

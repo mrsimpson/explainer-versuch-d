@@ -14,13 +14,15 @@ blocks:
     title: Vier Muster
     blocks:
       - type: table
-        caption: Vier Muster mit erfundenen Gruppen
+        caption: Muster und Erkennungszeichen
         header: [Muster, Daran erkennst du es]
         rows:
           - ["Verallgemeinerung", "„alle“, „immer“, „die sind“"]
-          - ["Klischee", "ein festes Bild von einer Gruppe"]
+          - ["Klischee", "ein festes Bild, oft mit „typisch“"]
           - ["abwertende Bezeichnung", "ein Name, der herabsetzt"]
           - ["Witz auf Kosten einer Gruppe", "gelacht wird über alle, die dazugehören"]
+      - type: text
+        text: "Sprache, die Menschen wegen ihrer Gruppe herabsetzt, nennt man **diskriminierend**. Zum Üben gibt es hier nur erfundene Gruppen: die Klasse 9c, die Fans des FC Wolkenkuckucksheim und die Zorks vom Planeten Zork."
       - type: note
         title: Die Prüffrage
         blocks:
@@ -34,18 +36,18 @@ blocks:
     blocks:
       - type: categorization
         id: muster-sortieren
-        text: "Alle Sätze sind erfunden, und keiner stimmt. Welches Muster steckt darin?"
+        text: "Alle Sätze sind erfunden, und keiner stimmt. Welches Muster fällt am meisten auf? Ein Witz zählt als Witz."
         criterion: "Art der Herabsetzung"
         categories: [Verallgemeinerung, Klischee, abwertende Bezeichnung, Witz auf Kosten einer Gruppe]
         items:
           - {
-              text: "„Die aus der 9c sind alle faul.“",
+              text: "„Die aus der 9c kommen alle zu spät.“",
               category: Verallgemeinerung,
               hint: "Über wie viele wird geurteilt?",
               reason: "„alle“ spricht über jeden Menschen der Klasse.",
             }
           - {
-              text: "„Ein Zork? Trägt bestimmt eine dicke Brille und redet nur über Raumschiffe.“",
+              text: "„Typisch Zork: dicke Brille und nur Raumschiffe im Kopf.“",
               category: Klischee,
               hint: "Welches Bild wird erwartet?",
               reason: "Ein festes Bild, das angeblich zu jedem vom Planeten Zork passt. Das ist ein Klischee und stimmt nicht.",
@@ -57,10 +59,10 @@ blocks:
               reason: "„Krawalltruppe“ nennt die Fans so, als wären sie alle Störer.",
             }
           - {
-              text: "„Wie viele Zorks braucht man für eine Glühbirne? Alle, weil keiner es kapiert.“",
+              text: "„Wie viele Zorks braucht man für eine Glühbirne? Drei: Einer hält sie, zwei suchen die Anleitung.“",
               category: Witz auf Kosten einer Gruppe,
               hint: "Worüber soll gelacht werden?",
-              reason: "Gelacht wird darüber, dass angeblich alle Zorks dumm sind.",
+              reason: "Gelacht wird darüber, dass Zorks angeblich nichts allein können.",
             }
           - {
               text: "„Die Leute vom Planeten Zork lügen immer.“",
@@ -69,7 +71,7 @@ blocks:
               reason: "„immer“ und „die Leute“ sprechen über jeden von ihnen.",
             }
           - {
-              text: "„In der 9c sitzen doch lauter Träumer mit Kopfhörern.“",
+              text: "„Typisch 9c: Kopfhörer auf und in Gedanken woanders.“",
               category: Klischee,
               hint: "Welches Bild wird erwartet?",
               reason: "Ein festes Bild von der Klasse, das so nicht stimmt. Das ist ein Klischee.",

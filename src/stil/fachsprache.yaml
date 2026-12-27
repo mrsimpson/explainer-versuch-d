@@ -14,13 +14,13 @@ blocks:
     title: Woran du Fachsprache erkennst
     blocks:
       - type: text
-        text: "Eine **Fachsprache** ist die Sprache eines Fachs. Ein Fachwort ist genau festgelegt: „Fraktur der Speiche“ sagt, welcher Knochen gebrochen ist."
+        text: "Eine **Fachsprache** ist die Sprache eines Fachs. Ein Fachwort ist genau festgelegt: „Fraktur der Speiche“ sagt, welcher Knochen gebrochen ist. Fachsprache ist eine besonders genaue Form der Bildungssprache."
       - type: table
         caption: Merkmale
         header: [Merkmal, Beispiel]
         rows:
           - ["Fachwort", "Fraktur, Fotosynthese"]
-          - ["lange Wörter", "Siedetemperatur"]
+          - ["lange Zusammensetzung", "Siedetemperatur"]
           - ["Passiv, ohne Person", "Die Lösung wird erhitzt."]
           - ["Nominalstil", "Nach der Erwärmung …"]
   - type: section
@@ -137,10 +137,10 @@ blocks:
             }
         explanation: In Fachtexten treten diese Mittel oft zusammen auf.
       - type: text
-        text: "Lies diesen Absatz, wie er in einem Schulbuch stehen könnte: „Nach der Erwärmung der Flüssigkeit erfolgt bei 100 °C und Normaldruck der Übergang von Wasser in den gasförmigen Zustand. Dieser Vorgang wird als Verdampfen bezeichnet.“"
+        text: "Lies diesen Absatz, wie er in einem Schulbuch stehen könnte: „Nach der Erwärmung der Flüssigkeit erfolgt bei 100 °C und Normaldruck (dem gewöhnlichen Luftdruck) der Übergang von Wasser in den gasförmigen Zustand. Dieser Vorgang wird als Verdampfen bezeichnet.“"
       - type: multiple-choice
         id: absatz-regler
-        text: "Wo liegt der Absatz auf den beiden Reglern?"
+        text: "Wo liegt der Absatz zwischen Verbal- und Nominalstil und zwischen Alltags- und Fachsprache?"
         options:
           - {
               text: "Nah beim Nominalstil",
@@ -163,6 +163,8 @@ blocks:
         task: "Erkläre den Absatz einer jüngeren Person in eigenen Worten."
         points:
           - { text: "Du benutzt Verben, wo im Absatz Nomen stehen.", source: "/stil/verbal-nominal/#regel" }
-          - { text: "Du erklärst das Fachwort „Verdampfen“.", source: "/stil/fachsprache/#merkmale" }
+          - { text: "Du erklärst, was „Verdampfen“ heißt.", source: "/stil/fachsprache/#merkmale" }
           - { text: "Du nennst, dass Wasser dabei zu Gas wird.", source: "/stil/fachsprache/#merkmale" }
         solution: "Zum Beispiel: „Wenn du Wasser auf 100 Grad erhitzt, fängt es an zu kochen. Dabei wird es zu Gas. Das nennt man Verdampfen.“"
+      - type: text
+        text: "Fachsprache will genau bei der Sache bleiben. Im Alltag sagt ein Satz oft mehr als die Sache. Darum geht es als Nächstes."

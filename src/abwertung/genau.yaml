@@ -8,7 +8,7 @@ blocks:
     title: Ärger ohne Herabsetzung
     blocks:
       - type: text
-        text: "Du wartest, und jemand aus der 9c kommt zu spät. Ärgern darfst du dich. Aber was sagst du?"
+        text: "Mira aus der 9c sollte nicht „faul“ heißen. Aber was, wenn dich wirklich etwas ärgert? Du wartest, und jemand kommt zu spät. Ärgern darfst du dich. Aber was sagst du?"
   - type: section
     id: mittel
     title: So sagst du es genau
@@ -18,7 +18,7 @@ blocks:
         header: [Pauschal, Genau]
         rows:
           - ["„Die sind immer zu spät.“", "„Ben kam heute zehn Minuten später.“"]
-          - ["„Typisch 9c.“", "„Beim Aufbau fehlten gestern zwei Stühle.“"]
+          - ["„Typisch 9c.“", "„Beim Aufbau für das Schulfest fehlten gestern zwei Stühle.“"]
       - type: note
         title: Drei Fragen
         blocks:
@@ -113,7 +113,7 @@ blocks:
           - { text: "„Lea hat am Montag das Buch nicht zurückgegeben.“", correct: true, info: "Wer, was, wann." }
           - { text: "„Auf Lea ist nie Verlass.“", correct: false, info: "„nie“ urteilt über den ganzen Menschen." }
           - {
-              text: "„Typisch für die aus ihrer Klasse.“",
+              text: "„Typisch für die aus Leas Klasse.“",
               correct: false,
               info: "Aus einer Sache wird ein Urteil über eine Gruppe.",
             }
@@ -136,5 +136,19 @@ blocks:
           - { text: "„alle“, „immer“ und „typisch“ fehlen.", source: "/abwertung/muster/#mittel" }
           - { text: "Du benutzt keine abwertende Bezeichnung.", source: "/abwertung/muster/#mittel" }
         solution: "Zum Beispiel: „Ben aus der 9c wollte am Freitag den Ball mitbringen und hat ihn vergessen.“"
+      - type: open-task
+        id: aushang-pruefen
+        task: "Prüfe diesen erfundenen Aushang und nenne, wie er wirkt: „Jeder weiß: Die vom FC Wolkenkuckucksheim machen nur Ärger. Wollen Sie etwa, dass unser Sportplatz im Chaos versinkt?“"
+        points:
+          - {
+              text: "Du nennst die Verallgemeinerung („Jeder weiß“, „die … machen nur“).",
+              source: "/abwertung/muster/#mittel",
+            }
+          - {
+              text: "Du nennst die lenkende Frage und das Schlagwort „Chaos“.",
+              source: "/beeinflussung/saetze/#mittel",
+            }
+          - { text: "Du sagst, was zur Sache fehlt: Was ist wann passiert?", source: "/abwertung/genau/#mittel" }
+        solution: "Zum Beispiel: Der Aushang verurteilt alle Fans, fragt so, dass man nur Nein sagen kann, und nennt kein einziges Ereignis."
       - type: text
-        text: "**Zurück zur Frage vom Anfang:** Sprache ändert sich, zeigt Herkunft und Fach, trennt Sache und Beziehung. Sie kann lenken und verletzen. Wer ihre Mittel kennt, kann wählen."
+        text: "**Zurück zur Frage vom Anfang:** Sprache ändert sich, zeigt Herkunft und Fach und sagt etwas über die Sache und über Beziehungen. Sie kann informieren, lenken und verletzen. Wer ihre Mittel kennt, kann wählen."

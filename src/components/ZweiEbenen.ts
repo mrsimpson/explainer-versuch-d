@@ -45,7 +45,7 @@ export function reason(task: Task, answer: Antwort, _props?: Props, _lang?: stri
   const teile: string[] = [];
   if (answer.sach !== 0) teile.push("Was sagt der Satz über die Sache? Nenne nur, was man nachprüfen kann.");
   if (answer.beziehung !== 0) {
-    teile.push(`Was sagt er darüber, wie die beiden zueinander stehen? Achte auf dieses Signal: ${task.signal}`);
+    teile.push(`Was sagt der Satz darüber, wie die beiden zueinander stehen? Achte auf dieses Signal: ${task.signal}`);
   }
   return teile.join(" ");
 }

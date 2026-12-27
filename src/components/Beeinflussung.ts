@@ -2,7 +2,7 @@
 // hat ein Gewicht; die Stufe ist 1 plus die Gewichte, höchstens 5.
 import { gleicheMenge, mischen, zufall } from "./Zufall.ts";
 
-export type Mittel = "schlagwort" | "beschoenigend" | "verallgemeinerung" | "suggestiv" | "rhetorisch";
+export type Mittel = "schlagwort" | "beschoenigend" | "verallgemeinerung" | "frage";
 
 export const MITTEL: { id: Mittel; name: string; gewicht: number; frage: string }[] = [
   {
@@ -13,13 +13,7 @@ export const MITTEL: { id: Mittel; name: string; gewicht: number; frage: string 
   },
   { id: "beschoenigend", name: "beschönigendes Wort", gewicht: 1, frage: "Welches Wort wäre nüchtern?" },
   { id: "verallgemeinerung", name: "Verallgemeinerung", gewicht: 1, frage: "Wurden wirklich alle gefragt?" },
-  {
-    id: "suggestiv",
-    name: "suggestive Frage",
-    gewicht: 2,
-    frage: "Kannst du hier ohne schlechtes Gefühl anders antworten?",
-  },
-  { id: "rhetorisch", name: "rhetorische Frage", gewicht: 2, frage: "Erwartet die Frage überhaupt eine Antwort?" },
+  { id: "frage", name: "lenkende Frage", gewicht: 2, frage: "Lässt dir die Frage wirklich die Wahl?" },
 ];
 
 export interface Thema {
@@ -27,8 +21,8 @@ export interface Thema {
   beschoenigend?: string;
   schlagwort: string;
   verallgemeinerung: string;
-  suggestiv: string;
-  rhetorisch: string;
+  /** Lenkende Fragen: eine suggestive und eine rhetorische. */
+  fragen: [string, string];
 }
 
 export const THEMEN: Thema[] = [
@@ -37,66 +31,58 @@ export const THEMEN: Thema[] = [
     beschoenigend: "Der Eintritt ins Freibad wird ab Mai um einen Euro angepasst.",
     schlagwort: "Abzocke!",
     verallgemeinerung: "Jeder weiß:",
-    suggestiv: "Wollen Sie sich das wirklich gefallen lassen?",
-    rhetorisch: "Wer soll das noch bezahlen?",
+    fragen: ["Wollen Sie sich das wirklich gefallen lassen?", "Wer soll das noch bezahlen?"],
   },
   {
     neutral: "In der Mensa gibt es ab Montag freitags kein Fleisch.",
     beschoenigend: "Die Mensa optimiert ab Montag den Speiseplan am Freitag.",
     schlagwort: "Bevormundung!",
     verallgemeinerung: "Alle Eltern sind sich einig:",
-    suggestiv: "Oder finden Sie es etwa gut, dass man Kindern das Essen vorschreibt?",
-    rhetorisch: "Wo bleibt da die Freiheit?",
+    fragen: ["Oder finden Sie es etwa gut, dass man Kindern das Essen vorschreibt?", "Wo soll das noch hinführen?"],
   },
   {
     neutral: "Ab Februar bleiben Handys in den Pausen ausgeschaltet.",
     beschoenigend: "Ab Februar gibt es in den Pausen eine digitale Auszeit.",
     schlagwort: "Zukunft sichern!",
     verallgemeinerung: "Jeder weiß:",
-    suggestiv: "Sie wollen doch auch, dass Kinder wieder miteinander reden, oder?",
-    rhetorisch: "Wer kann da noch Nein sagen?",
+    fragen: ["Sie wollen doch auch, dass Kinder wieder miteinander reden, oder?", "Wer kann da noch Nein sagen?"],
   },
   {
     neutral: "Die Stadt baut in der Schulstraße einen Radweg und streicht dafür zwölf Parkplätze.",
     beschoenigend: "Die Stadt baut in der Schulstraße einen Radweg und ordnet den Parkraum neu.",
     schlagwort: "Chaos!",
     verallgemeinerung: "Niemand will das:",
-    suggestiv: "Wollen Sie wirklich, dass Ihre Straße im Stau versinkt?",
-    rhetorisch: "Wo sollen wir denn noch parken?",
+    fragen: ["Wollen Sie wirklich, dass Ihre Straße im Stau versinkt?", "Wo sollen wir denn noch parken?"],
   },
   {
     neutral: "Für Goldfische gibt es jetzt Sonnenbrillen zu kaufen.",
     schlagwort: "Tierwohl!",
     verallgemeinerung: "Alle Fischfreunde wissen:",
-    suggestiv: "Wollen Sie wirklich, dass Ihre Goldfische weiter ohne Sonnenbrille leben?",
-    rhetorisch: "Wer denkt an die armen Fischaugen?",
+    fragen: [
+      "Wollen Sie wirklich, dass Ihre Goldfische weiter ohne Sonnenbrille leben?",
+      "Wer denkt an die armen Fischaugen?",
+    ],
   },
 ];
 
-/** Alle Zusammenstellungen: höchstens drei Mittel, höchstens eine Frage, nicht zugleich Schlagwort und Beschönigung. */
+/** Alle Zusammenstellungen: höchstens drei Mittel, nicht zugleich Schlagwort und Beschönigung. */
 export function kombinationen(thema: Thema): Mittel[][] {
   const moeglich = MITTEL.map((m) => m.id).filter((id) => id !== "beschoenigend" || thema.beschoenigend);
   let alle: Mittel[][] = [[]];
   for (const id of moeglich) alle = [...alle, ...alle.map((k) => [...k, id])];
-  return alle.filter(
-    (k) =>
-      k.length <= 3 &&
-      !(k.includes("suggestiv") && k.includes("rhetorisch")) &&
-      !(k.includes("schlagwort") && k.includes("beschoenigend")),
-  );
+  return alle.filter((k) => k.length <= 3 && !(k.includes("schlagwort") && k.includes("beschoenigend")));
 }
 
 export const stufeVon = (mittel: readonly Mittel[]) =>
   Math.min(5, 1 + mittel.reduce((summe, id) => summe + (MITTEL.find((m) => m.id === id)?.gewicht ?? 0), 0));
 
-export function aeusserung(thema: Thema, mittel: readonly Mittel[]): string {
+export function aeusserung(thema: Thema, mittel: readonly Mittel[], variante = 0): string {
   const hat = (id: Mittel) => mittel.includes(id);
   return [
     hat("schlagwort") ? thema.schlagwort : "",
     hat("verallgemeinerung") ? thema.verallgemeinerung : "",
     hat("beschoenigend") ? (thema.beschoenigend ?? thema.neutral) : thema.neutral,
-    hat("suggestiv") ? thema.suggestiv : "",
-    hat("rhetorisch") ? thema.rhetorisch : "",
+    hat("frage") ? thema.fragen[variante % 2]! : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -125,7 +111,8 @@ export function generate(seed: number, _props?: Props): Task {
   const anzahl = Math.floor(next() * 4);
   const passend = kombinationen(thema).filter((k) => k.length === anzahl);
   const mittel = mischen(passend, next)[0] ?? [];
-  return { satz: aeusserung(thema, mittel), mittel, stufe: stufeVon(mittel) };
+  const variante = Math.floor(next() * 2);
+  return { satz: aeusserung(thema, mittel, variante), mittel, stufe: stufeVon(mittel) };
 }
 
 /** „keines“ ist das Kreuz für eine Äußerung ohne Mittel. */
@@ -169,7 +156,6 @@ export function describe(task: Task, _props: Props, _lang: string): { task: stri
 export const about = {
   task: "Eine Äußerung mit null bis drei Mitteln der Beeinflussung. Das Kind setzt sie auf eine Stufe und kreuzt die Mittel an.",
   answer: "Eine Stufe von 1 bis 5 und die Mittel.",
-  correct:
-    "Stufe 1 ohne Mittel; jedes Mittel schiebt um eine Stufe, eine suggestive oder rhetorische Frage um zwei, höchstens bis 5.",
+  correct: "Stufe 1 ohne Mittel; jedes Mittel schiebt um eine Stufe, eine lenkende Frage um zwei, höchstens bis 5.",
   mistakes: ["Die Stufe ist falsch berechnet.", "Ein Mittel ist übersehen oder zu viel angekreuzt."],
 };

@@ -87,6 +87,38 @@ Kapitel 6 hat keine Wiederholungsseite: Die Voraussetzung (`manipulation-durch-s
 
 **Angesehen:** alle Seiten in 360 px, Stichprobe am Desktop; jede eigene Komponente mit Rückmeldung, keine Konsolenfehler, kein Querscrollen. Behoben: doppeltes „Merkmal:“, Wortbruch in Wortnetz und Reihenfolge, doppelter Punkt in der Lösung von ZweiEbenen. Die Scope- und Tutor-Seiten der Laufzeit nicht einzeln angesehen.
 
+**Prüfungen (zweite Stufe, je ein eigener Unteragent):** Learner Check `dialekt/standard`, Whole-app Check, Subject Check
+aller Seiten.
+
+*Gefunden und geändert:*
+- Alle Regler: Die Zeile „Stufe 3: …“ las sich als Vorauswahl, 2 und 4 waren unerklärt. Jetzt steht da, was 1, 3 und 5
+  heißen und dass die anderen Zahlen dazwischen liegen.
+- Beeinflussung: „suggestive“ und „rhetorische Frage“ waren nicht sicher zu trennen; jetzt ein Kreuz „lenkende Frage“.
+  Überschrift „Drei Mittel“ passte nicht zur Tabelle. „Freiheit“ steckte unerkannt in einer Frage (ersetzt). Prüfpunkte
+  der offenen Aufgabe weiter gefasst.
+- Dialekt: Merkmale, „Niederdeutsch“ und die drei Sprachformen erklärt; Tabellenbeispiel nicht mehr wortgleich die
+  Aufgabe; „Nachlesen“-Links zeigen auf die passende Stelle; Zuordnen mit neuen Wörtern statt Abschreiben.
+- Sprachwandel: Ursachen heißen überall gleich; „Fenster“ und „googeln“ nehmen beide vertretbaren Antworten an;
+  falsche Aussage zur Verbstellung entfernt; „dass“ seit 1998.
+- Stil und Fachsprache: weitere richtige Wortkartenfolgen angenommen; „durch“ und „gemischt“ erklärt; Begriffe
+  angeglichen; Übergang ergänzt.
+- Sache und Beziehung: „Sachebene“-Lösung beim Zuhören war ein Appell (ersetzt); Schritte der Klärung werden jetzt
+  erklärt; „er“ in der Rückmeldung berichtigt.
+- Diskriminierende Sprache: Beispiele je nur ein Muster; erfundene Gruppen vorgestellt; „diskriminierend“ erklärt;
+  zusätzliche offene Aufgabe als Abschluss (Aushang prüfen).
+
+*Nicht umgesetzt:*
+- Startabsatz wiederholt sich auf der ersten Seite („Worum geht es?“): zeichnet die Laufzeit, nicht änderbar.
+- Kapitel 6 ohne Wiederholungsseite: Auftrag (Wiederholung ist Kapitel 5).
+- Wertung nur „aufwertend, neutral, abwertend“, kein Wert „beschönigend“: Auftrag. Die Seite sagt jetzt, dass ein
+  beschönigendes Wort aufwertet.
+- Leichte Aufgaben (Wiederholungen, Kurzformen, einige Auswahl- und Richtig/Falsch-Fragen) und Steigerung innerhalb
+  der Kapitel: größerer Umbau, für diesen Entwurf offen.
+- Wenig Abwechslung der generierten Aufgaben (Dialekt 5 Sätze, ZweiEbenen 4, Regler Genau 2): braucht neue Inhalte.
+- Steckbriefe „Kita“ und „Fräulein“ zeigen die Herkunft, aus der man die Ursache liest: so gewollt (begründen).
+- „in dem Walde“: Einschätzung des Prüfers ohne Nachschlagewerk; Frage auf die Endung -e verengt.
+- Keine durchgehende Geschichte: Auftrag sieht kurze Äußerungen vor.
+
 
 ## Explore
 
@@ -229,7 +261,10 @@ Kapitel 6 hat keine Wiederholungsseite: Die Voraussetzung (`manipulation-durch-s
 - [x] Kapitel 4 Zwei Ebenen: ZweiEbenen, Sache und Beziehung, Streit verstehen
 - [x] Kapitel 5 Beeinflussung: Beeinflussung (generiert), Wertung im Wortnetz
 - [x] Kapitel 6 Diskriminierende Sprache: Muster erkennen, Genau statt abwertend
-<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
+- [ ] Learner Check der Musterseite (Dialekt und Standardsprache) durch einen Unteragenten; Befunde beheben
+- [ ] Whole-app Check durch einen Unteragenten; Befunde beheben, unter Notes festhalten
+- [ ] Subject Check aller Seiten durch einen Unteragenten; Befunde beheben, unter Notes festhalten
+<!-- tasks: pages (9 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

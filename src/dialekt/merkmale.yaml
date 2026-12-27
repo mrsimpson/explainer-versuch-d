@@ -8,7 +8,7 @@ blocks:
     title: Ein Brötchen, viele Namen
     blocks:
       - type: text
-        text: "Du bestellst in vier Städten dasselbe Gebäck. In jeder Bäckerei hörst du ein anderes Wort. Kennst du sie?"
+        text: "Du bestellst in vier Gegenden dasselbe Gebäck. In jeder Bäckerei hörst du ein anderes Wort. Kennst du sie?"
       - type: table
         caption: Wörter für das Brötchen
         header: [Wort, Wo du es hörst]
@@ -22,13 +22,13 @@ blocks:
     title: Wörter, Laute, Grammatik
     blocks:
       - type: text
-        text: "Ein **Dialekt** gehört zu einer Region. Du erkennst ihn an drei Arten von Merkmalen. Er folgt Regeln und ist kein falsches Deutsch."
+        text: "Ein **Dialekt** gehört zu einer Region. Du erkennst ihn an drei Arten von Merkmalen. Er folgt Regeln und ist kein falsches Deutsch. Regionale Wörter wie „Semmel“ hörst du auch außerhalb des Dialekts."
       - type: table
         caption: Drei Arten von Merkmalen
         header: [Art, "Dialekt und Standardsprache"]
         rows:
-          - ["Wort", "Sonnabend (Norden), auch Samstag"]
-          - ["Laut", "Water, Appel, maken (niederdeutsch) – Wasser, Apfel, machen"]
+          - ["Wort", "Sonnabend (Norden), anderswo Samstag"]
+          - ["Laut", "Water, Appel, maken (niederdeutsch, das Platt des Nordens) – Wasser, Apfel, machen"]
           - ["Grammatik", "der Paul (Mitte, Süden) – Paul"]
       - type: note
         title: Auch in der Alltagssprache
@@ -106,11 +106,11 @@ blocks:
         explanation: In der gesprochenen Sprache der Mitte und des Südens ist der Artikel vor Vornamen üblich.
       - type: matching
         id: laut-zuordnen
-        text: Ordne jeder niederdeutschen Form die Form der Standardsprache zu.
+        text: "Neue niederdeutsche Wörter: Was bedeuten sie? Nutze die Lautunterschiede von oben."
         pairs:
-          - { left: Water, right: Wasser }
-          - { left: Appel, right: Apfel }
-          - { left: maken, right: machen }
-        explanation: "Dieselben Wörter, andere Laute: t für ss, pp für pf, k für ch."
+          - { left: slapen, right: schlafen }
+          - { left: Tid, right: Zeit }
+          - { left: Peper, right: Pfeffer }
+        explanation: "Niederdeutsch hat oft p statt f oder pf und t statt z oder ss."
       - type: text
         text: Als Nächstes ordnest du ganze Sätze zwischen Dialekt und Standardsprache ein.

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Sätze, die lenken
 competencies: [manipulation-durch-sprache]
-scope: "Suggestive Fragen geben die Antwort vor, rhetorische Fragen erwarten keine. Verallgemeinerungen mit alle, nie, jeder weiß behaupten mehr, als belegt ist. Eine beeinflussende Äußerung lässt sich informierend umschreiben."
+scope: "Lenkende Fragen sind suggestiv (sie geben die Antwort vor) oder rhetorisch (sie erwarten keine). Verallgemeinerungen mit alle, nie, jeder weiß behaupten mehr, als belegt ist. Eine beeinflussende Äußerung lässt sich informierend umschreiben."
 blocks:
   - type: section
     id: einstieg
@@ -11,7 +11,7 @@ blocks:
         text: "„Sie wollen doch auch nicht, dass Kinder hungern?“ Wer kann hier Ja sagen? Die Frage gibt die Antwort vor."
   - type: section
     id: mittel
-    title: Drei Mittel
+    title: Mittel, die lenken
     blocks:
       - type: table
         caption: So schiebt jedes Mittel den Regler
@@ -23,7 +23,9 @@ blocks:
           - ["Verallgemeinerung", "plus 1"]
           - ["lenkende Frage", "plus 2"]
       - type: text
-        text: "Eine **suggestive Frage** gibt die Antwort vor. Eine **rhetorische Frage** erwartet gar keine. Eine **Verallgemeinerung** („alle“, „nie“, „jeder weiß“) behauptet mehr, als man belegen kann. Höher als Stufe 5 geht es nicht."
+        text: "**Schlagwort** und **beschönigendes Wort** kennst du schon. Eine **Verallgemeinerung** („alle“, „nie“, „jeder weiß“) behauptet mehr, als man belegen kann."
+      - type: text
+        text: "Eine **lenkende Frage** lässt dir keine echte Wahl. Sie kann suggestiv sein („… doch auch, oder?“) oder rhetorisch, also gar keine Antwort erwarten („Wer soll das bezahlen?“). Höher als Stufe 5 geht es nicht."
       - type: text
         text: "Eine Meinung ist noch keine Manipulation. „Ich finde das zu teuer, weil ich wenig Geld habe“ nennt einen Grund."
   - type: section
@@ -35,9 +37,9 @@ blocks:
         component: Beeinflussung
         examples:
           accepted:
-            - { answer: { stufe: 4, mittel: [schlagwort, rhetorisch] }, seed: 1 }
+            - { answer: { stufe: 4, mittel: [beschoenigend, frage] }, seed: 1 }
           rejected:
-            - { answer: { stufe: 5, mittel: [schlagwort, rhetorisch] }, seed: 1 }
+            - { answer: { stufe: 5, mittel: [beschoenigend, frage] }, seed: 1 }
       - type: multiple-choice
         id: parkplatz-text
         text: "Welche Mittel stecken in diesem Aufruf?"
@@ -56,7 +58,7 @@ blocks:
               correct: true,
               info: "„Zukunft statt Stillstand“ stellt gut gegen schlecht, ohne Grund.",
             }
-          - { text: "suggestive Frage", correct: true, info: "Wer will schon Chaos für Kinder?" }
+          - { text: "lenkende Frage", correct: true, info: "Wer will schon Chaos für Kinder?" }
           - { text: "genaue Angabe der Kosten", correct: false, info: "Es wird kein Betrag genannt." }
         explanation: Der Text wirkt, ohne zu sagen, wie viel es kostet.
       - type: single-choice
@@ -89,9 +91,12 @@ blocks:
         task: "Schreibe den Aufruf zum Parkplatz oben so um, dass er informiert. Die Gebühr steigt (erfunden) um 50 Cent je Stunde, das Geld soll für sichere Schulwege sein."
         points:
           - { text: "„Jeder weiß“ und die Frage am Ende fehlen.", source: "/beeinflussung/saetze/#mittel" }
-          - { text: "Du schreibst „Gebührenerhöhung“ und nennst 50 Cent.", source: "/beeinflussung/woerter/#mittel" }
           - {
-              text: "Statt „Zukunft“ oder „Chaos“ steht der Grund: sichere Schulwege.",
+              text: "Du sagst offen, dass die Gebühr steigt, und nennst die 50 Cent.",
+              source: "/beeinflussung/woerter/#mittel",
+            }
+          - {
+              text: "Statt „Zukunft statt Stillstand“ oder „Chaos“ steht der Grund: sichere Schulwege. „Klacks“ fehlt.",
               source: "/beeinflussung/woerter/#mittel",
             }
         solution: "Zum Beispiel: „Die Parkgebühr soll um 50 Cent je Stunde steigen. Mit dem Geld will die Stadt Schulwege sicherer machen. Was halten Sie davon?“"

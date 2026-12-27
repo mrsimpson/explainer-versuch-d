@@ -14,7 +14,7 @@ blocks:
     title: Zwei Mittel
     blocks:
       - type: text
-        text: "Ein **beschönigendes Wort** (Euphemismus) lässt etwas Unangenehmes harmlos klingen. Ein **Schlagwort** klingt gut oder schlecht, ohne etwas zu begründen."
+        text: "Ein **beschönigendes Wort** (Euphemismus) lässt etwas Unangenehmes harmlos klingen. Es **wertet** die Sache damit **auf**. Ein **Schlagwort** klingt gut oder schlecht, ohne etwas zu begründen."
       - type: table
         caption: Zwei Wörter, eine Sache
         header: [Nüchtern, Beschönigend]

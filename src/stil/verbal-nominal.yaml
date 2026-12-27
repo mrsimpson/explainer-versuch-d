@@ -14,9 +14,9 @@ blocks:
     title: Verben oder Nomen
     blocks:
       - type: text
-        text: "Im **Verbalstil** tragen Verben die Handlung. Im **Nominalstil** tragen sie Nomen. Beim Umformen wird aus dem Verb ein Nomen, aus dem Nebensatz eine Wortgruppe."
+        text: "Im **Verbalstil** tragen Verben die Handlung. Im **Nominalstil** tragen sie Nomen. Beim Umformen wird aus dem Verb ein Nomen, aus dem Nebensatz eine Wortgruppe. Wer handelt, steht dann manchmal hinter „durch“: „die Begrüßung durch die Möwen“. **Gemischt** ist ein Satz mit Nomengruppe und normalem Verb."
       - type: table
-        caption: Zeitwort und Präposition
+        caption: Nebensatz und Nomengruppe
         header: [Nebensatz, Nomengruppe]
         rows:
           - ["nachdem …", "nach + Dativ"]
