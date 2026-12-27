@@ -1,10 +1,21 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: deutsch/sprache
+title: Sprache und Wirkung
+intro: "Was macht Sprache – und was macht sie mit uns? Sprache ändert sich, zeigt, woher wir kommen, und kann informieren, lenken oder verletzen. Hier übst du, das zu erkennen."
 languages: [de]
-chapters: [thema]
+chapters: [dialekt]
+sources:
+  - title: DWDS – Digitales Wörterbuch der deutschen Sprache
+    url: https://www.dwds.de/
+  - title: Duden online
+    url: https://www.duden.de/
+  - title: Atlas zur deutschen Alltagssprache
+    url: https://www.atlas-alltagssprache.de/
+  - title: "Wikipedia: Zweite Lautverschiebung, Benrather Linie, Niederdeutsche Sprache"
+    url: https://de.wikipedia.org/wiki/Niederdeutsche_Sprache
+scope:
+  text: "Sprachwandel, Dialekt, Verbal- und Nominalstil, Fachsprache, Sach- und Beziehungsebene, Manipulation durch Sprache und diskriminierende Sprache für die Klassen 9 und 10."
+  out:
+    - "Erbwort, Lehnwort, Fremdwort und Bedeutungswandel einzelner Wörter als eigenes Thema"
+    - "rhetorische Figuren, Werbung als Textsorte und das Prüfen von Quellen"

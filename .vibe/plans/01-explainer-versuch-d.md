@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: explainer-versuch-d, first version
@@ -27,6 +27,7 @@ Kinder der Klassen 9–10 erkennen, wie Sprache sich wandelt, sich nach Region u
 - Archetyp Explainer, Format 2: Auftrag; jede Seite erklärt und übt, eigene Komponenten sind möglich.
 - Strang `deutsch/sprache`: alle sieben Bausteine liegen dort (Auftrag).
 - `@lernapps/app-templates` genau `0.46.0`: Vorgabe der Orchestrator-Session.
+- `scope` ja: die App hat offene Aufgaben (in `app.yaml` und auf jeder Seite).
 - Keine Prüfer: Learner Check, Subject Check und Whole-app Check werden übersprungen (Vorgabe).
 
 ## Notes
@@ -206,12 +207,12 @@ Kapitel 6 hat keine Wiederholungsseite: Die Voraussetzung (`manipulation-durch-s
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Muster: Seite Dialekt und Standardsprache mit der Komponente Regler bauen (Einordnen, Merkmale, Rückmeldung) und in 360 px ansehen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
