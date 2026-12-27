@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sätze, die lenken
+competencies: [manipulation-durch-sprache]
+scope: "Suggestive Fragen geben die Antwort vor, rhetorische Fragen erwarten keine. Verallgemeinerungen mit alle, nie, jeder weiß behaupten mehr, als belegt ist. Eine beeinflussende Äußerung lässt sich informierend umschreiben."
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine Frage, die schon antwortet
+    blocks:
+      - type: text
+        text: "„Sie wollen doch auch nicht, dass Kinder hungern?“ Wer kann hier Ja sagen? Die Frage gibt die Antwort vor."
+  - type: section
+    id: mittel
+    title: Drei Mittel
+    blocks:
+      - type: table
+        caption: So schiebt jedes Mittel den Regler
+        header: [Mittel, Stufen]
+        rows:
+          - ["keines", "Stufe 1"]
+          - ["Schlagwort", "plus 1"]
+          - ["beschönigendes Wort", "plus 1"]
+          - ["Verallgemeinerung", "plus 1"]
+          - ["lenkende Frage", "plus 2"]
+      - type: text
+        text: "Eine **suggestive Frage** gibt die Antwort vor. Eine **rhetorische Frage** erwartet gar keine. Eine **Verallgemeinerung** („alle“, „nie“, „jeder weiß“) behauptet mehr, als man belegen kann. Höher als Stufe 5 geht es nicht."
+      - type: text
+        text: "Eine Meinung ist noch keine Manipulation. „Ich finde das zu teuer, weil ich wenig Geld habe“ nennt einen Grund."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: einfluss-regler
+        component: Beeinflussung
+        examples:
+          accepted:
+            - { answer: { stufe: 4, mittel: [schlagwort, rhetorisch] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 5, mittel: [schlagwort, rhetorisch] }, seed: 1 }
+      - type: multiple-choice
+        id: parkplatz-text
+        text: "Welche Mittel stecken in diesem Aufruf?"
+        material:
+          - type: text
+            text: "„Jeder weiß: Unsere Stadt braucht Zukunft statt Stillstand. Die kleine Gebührenanpassung am Parkplatz ist dafür nur ein Klacks. Oder wollen Sie etwa, dass unsere Kinder im Chaos aufwachsen?“"
+        options:
+          - { text: "Verallgemeinerung", correct: true, info: "„Jeder weiß“ behauptet Zustimmung von allen." }
+          - {
+              text: "beschönigendes Wort",
+              correct: true,
+              info: "„Gebührenanpassung“ und „Klacks“ machen die Kosten klein.",
+            }
+          - {
+              text: "Antithese als Schlagwörter",
+              correct: true,
+              info: "„Zukunft statt Stillstand“ stellt gut gegen schlecht, ohne Grund.",
+            }
+          - { text: "suggestive Frage", correct: true, info: "Wer will schon Chaos für Kinder?" }
+          - { text: "genaue Angabe der Kosten", correct: false, info: "Es wird kein Betrag genannt." }
+        explanation: Der Text wirkt, ohne zu sagen, wie viel es kostet.
+      - type: single-choice
+        id: suggestiv-erkennen
+        text: "Welche Frage lässt eine offene Antwort zu?"
+        options:
+          - {
+              text: "„Was hältst du von dem neuen Radweg?“",
+              correct: true,
+              info: "Ja, Nein und alles dazwischen ist möglich.",
+            }
+          - {
+              text: "„Du findest den Radweg doch auch überflüssig, oder?“",
+              correct: false,
+              info: "„doch auch … oder“ legt die Antwort vor.",
+            }
+          - {
+              text: "„Wer braucht denn so einen Radweg?“",
+              correct: false,
+              info: "Die Frage erwartet keine Antwort, sie behauptet: niemand.",
+            }
+        explanation: Offene Fragen geben keine Richtung vor.
+      - type: true-false
+        id: meinung-manipulation
+        text: "Jede Meinung ist eine Manipulation."
+        answer: false
+        explanation: "Eine Meinung, die Gründe nennt und als Meinung erkennbar ist, lässt anderen die Wahl."
+      - type: open-task
+        id: aufruf-umschreiben
+        task: "Schreibe den Aufruf zum Parkplatz oben so um, dass er informiert. Die Gebühr steigt (erfunden) um 50 Cent je Stunde, das Geld soll für sichere Schulwege sein."
+        points:
+          - { text: "„Jeder weiß“ und die Frage am Ende fehlen.", source: "/beeinflussung/saetze/#mittel" }
+          - { text: "Du schreibst „Gebührenerhöhung“ und nennst 50 Cent.", source: "/beeinflussung/woerter/#mittel" }
+          - {
+              text: "Statt „Zukunft“ oder „Chaos“ steht der Grund: sichere Schulwege.",
+              source: "/beeinflussung/woerter/#mittel",
+            }
+        solution: "Zum Beispiel: „Die Parkgebühr soll um 50 Cent je Stunde steigen. Mit dem Geld will die Stadt Schulwege sicherer machen. Was halten Sie davon?“"
+      - type: text
+        text: "Manche Sprache lenkt nicht nur, sie verletzt. Darum geht es im nächsten Kapitel."

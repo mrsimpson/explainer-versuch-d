@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: [deutsch/nachricht-und-kommentar, deutsch/rhetorische-figuren]
+scope: "Wiederholung: Nachricht und Kommentar, rhetorische Frage, Klimax und Antithese."
+blocks:
+  - type: text
+    text: "**Nachricht und Kommentar:** Eine Nachricht informiert über das, was geschah. Ein Kommentar sagt, wie jemand es bewertet."
+  - type: text
+    text: "**Rhetorische Figuren:** Die rhetorische Frage erwartet keine Antwort. Die Klimax steigert: „gut, besser, am besten“. Die Antithese stellt Gegensätze nebeneinander: „Fortschritt statt Stillstand“."
+  - type: self-test
+    question: "Welcher Satz gehört in eine Nachricht?"
+    options:
+      - {
+          text: "„Der Stadtrat beschloss am Dienstag höhere Parkgebühren.“",
+          correct: true,
+          info: "Wer, was, wann: ohne Bewertung.",
+        }
+      - { text: "„Endlich traut sich der Stadtrat etwas!“", correct: false, info: "„Endlich“ und der Ausruf werten." }

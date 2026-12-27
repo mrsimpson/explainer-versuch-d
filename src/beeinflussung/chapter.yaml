@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Beeinflussung
+summary: Welche Wörter und Sätze lenken, ohne zu begründen?
+pages: [wiederholung, woerter, saetze]

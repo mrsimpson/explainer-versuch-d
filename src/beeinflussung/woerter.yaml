@@ -1,0 +1,158 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wörter, die lenken
+competencies: [manipulation-durch-sprache]
+scope: "Beschönigende Wörter (Euphemismen) lassen Unangenehmes harmlos klingen, etwa Preisanpassung, Nullwachstum, freisetzen. Schlagwörter wie Freiheit, Zukunft oder Chaos klingen ohne Begründung gut oder schlecht. Synonyme können verschieden werten."
+blocks:
+  - type: section
+    id: einstieg
+    title: Teurer oder angepasst?
+    blocks:
+      - type: text
+        text: "Ein Brief vom Verein: „Ab März gibt es eine **Preisanpassung**.“ Zahlst du weniger oder mehr?"
+  - type: section
+    id: mittel
+    title: Zwei Mittel
+    blocks:
+      - type: text
+        text: "Ein **beschönigendes Wort** (Euphemismus) lässt etwas Unangenehmes harmlos klingen. Ein **Schlagwort** klingt gut oder schlecht, ohne etwas zu begründen."
+      - type: table
+        caption: Zwei Wörter, eine Sache
+        header: [Nüchtern, Beschönigend]
+        rows:
+          - ["Preiserhöhung", "Preisanpassung"]
+          - ["kein Wachstum", "Nullwachstum"]
+          - ["entlassen", "freisetzen"]
+      - type: note
+        title: Die Frage dazu
+        blocks:
+          - type: text
+            text: "Frag bei jedem Wort: Welches nüchterne Wort sagt dasselbe? Und: Wird ein Grund genannt?"
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: preis-netz
+        component: Wortnetz
+        props:
+          modus: verbinden
+          tasks:
+            - kern: Preiserhöhung
+              netz:
+                - { wort: Preisanpassung, verbindung: [Synonym] }
+                - { wort: Preissenkung, verbindung: [Gegenwort] }
+                - { wort: Preisschild, verbindung: [Wortfamilie, "keine davon"] }
+              erklaerung: "„Preisanpassung“ kann an der Stelle von „Preiserhöhung“ stehen, klingt aber harmloser."
+        examples:
+          accepted:
+            - { answer: { verbindungen: [Synonym, Gegenwort, Wortfamilie] } }
+          rejected:
+            - { answer: { verbindungen: [Gegenwort, Gegenwort, Wortfamilie] } }
+      - type: vue-component
+        id: wertung-netz
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          tasks:
+            - kern: Preisanpassung
+              netz:
+                - { wort: Preiserhöhung, verbindung: [Synonym] }
+                - { wort: Preissenkung, verbindung: [Gegenwort] }
+              feld: wertung
+              loesung: [aufwertend]
+              hinweis: "„Preisanpassung“ und „Preiserhöhung“ meinen dasselbe. „Anpassung“ klingt harmlos."
+              erklaerung: "Es klingt, als sei nur etwas Nötiges angeglichen worden."
+            - kern: Nullwachstum
+              netz:
+                - { wort: Stillstand, verbindung: [Synonym] }
+                - { wort: Wachstum, verbindung: [Gegenwort] }
+              feld: wertung
+              loesung: [aufwertend]
+              hinweis: "„Nullwachstum“ und „Stillstand“ meinen dasselbe. „Wachstum“ im Wort klingt nach etwas Gutem."
+              erklaerung: "Das Wort „Wachstum“ verdeckt, dass nichts wächst."
+            - kern: freisetzen
+              netz:
+                - { wort: entlassen, verbindung: [Synonym] }
+                - { wort: einstellen, verbindung: [Gegenwort] }
+              feld: wertung
+              loesung: [aufwertend]
+              hinweis: "„freisetzen“ und „entlassen“ meinen dasselbe. „frei“ klingt nach Freiheit."
+              erklaerung: "Wer eine Stelle verliert, ist nicht befreit. Das Wort beschönigt."
+            - kern: Preiserhöhung
+              netz:
+                - { wort: Preisanpassung, verbindung: [Synonym] }
+                - { wort: Preissenkung, verbindung: [Gegenwort] }
+              feld: wertung
+              loesung: [neutral]
+              hinweis: "„Preiserhöhung“ und „Preisanpassung“ meinen dasselbe. „Erhöhung“ sagt nüchtern, in welche Richtung es geht."
+              erklaerung: "Das Wort sagt nur, was passiert."
+        examples:
+          accepted:
+            - { answer: { wahl: aufwertend }, seed: 1 }
+          rejected:
+            - { answer: { wahl: neutral }, seed: 1 }
+      - type: categorization
+        id: schlagwoerter
+        text: "Wie wirkt das Wort, wenn es allein dasteht?"
+        criterion: "Merkmal: Klang ohne Begründung"
+        categories: [klingt gut, klingt schlecht, beschreibt nur]
+        items:
+          - {
+              text: "Zukunft",
+              category: klingt gut,
+              hint: "Möchte man dagegen sein?",
+              reason: "Kaum jemand ist gegen die Zukunft.",
+            }
+          - {
+              text: "Freiheit",
+              category: klingt gut,
+              hint: "Möchte man dagegen sein?",
+              reason: "Das Wort zieht Zustimmung an.",
+            }
+          - {
+              text: "Chaos",
+              category: klingt schlecht,
+              hint: "Möchtest du es haben?",
+              reason: "Es erzeugt Abwehr, ohne zu sagen, was los ist.",
+            }
+          - {
+              text: "Abzocke",
+              category: klingt schlecht,
+              hint: "Was wird damit unterstellt?",
+              reason: "Es wirft jemandem Betrug vor.",
+            }
+          - {
+              text: "Fahrplan",
+              category: beschreibt nur,
+              hint: "Weckt das Wort ein Gefühl?",
+              reason: "Es bezeichnet nur eine Liste mit Zeiten.",
+            }
+          - {
+              text: "Dienstag",
+              category: beschreibt nur,
+              hint: "Weckt das Wort ein Gefühl?",
+              reason: "Es bezeichnet nur einen Tag.",
+            }
+        explanation: Schlagwörter wirken durch ihren Klang.
+      - type: single-choice
+        id: schlagwort-pruefen
+        text: "„Für die Zukunft unserer Stadt!“ Was fehlt?"
+        options:
+          - {
+              text: "Was genau getan werden soll und warum",
+              correct: true,
+              info: "Erst dann kann man zustimmen oder nicht.",
+            }
+          - { text: "Ein weiteres Ausrufezeichen", correct: false, info: "Mehr Nachdruck ist kein Grund." }
+          - { text: "Das Wort „Freiheit“", correct: false, info: "Ein zweites Schlagwort begründet auch nichts." }
+        explanation: Ein Schlagwort ersetzt keinen Grund.
+      - type: matching
+        id: nuechtern-zuordnen
+        text: "Welches nüchterne Wort sagt dasselbe?"
+        pairs:
+          - { left: "Seniorenresidenz", right: "Altenheim" }
+          - { left: "Entsorgungspark", right: "Müllhalde" }
+          - { left: "Verschlankung", right: "Stellenabbau" }
+        explanation: "Das nüchterne Wort zeigt, worum es geht. „Residenz“ klingt nach Schloss, „Park“ nach Grün, „schlank“ nach gesund."
+      - type: text
+        text: Nicht nur einzelne Wörter lenken. Als Nächstes geht es um ganze Sätze.
