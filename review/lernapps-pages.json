@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "strand": "deutsch/sprache",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "sprachwandel/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/erbwort-lehnwort-fremdwort",
+        "deutsch/bedeutungswandel"
+      ]
+    },
+    {
+      "path": "sprachwandel/neue-woerter/",
+      "title": "Neue Wörter",
+      "competencies": [
+        "sprachwandel"
+      ]
+    },
+    {
+      "path": "sprachwandel/neue-formen/",
+      "title": "Neue Formen",
+      "competencies": [
+        "sprachwandel"
+      ]
+    },
+    {
+      "path": "dialekt/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/standard-und-bildungssprache"
+    },
+    {
+      "path": "dialekt/merkmale/",
+      "title": "Merkmale eines Dialekts",
+      "competencies": [
+        "dialekt"
+      ]
+    },
+    {
+      "path": "dialekt/standard/",
+      "title": "Dialekt und Standardsprache",
+      "competencies": [
+        "dialekt"
+      ]
+    },
+    {
+      "path": "stil/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/nominalisierung-grossschreiben"
+    },
+    {
+      "path": "stil/verbal-nominal/",
+      "title": "Verbalstil und Nominalstil",
+      "competencies": [
+        "nominalstil-und-verbalstil"
+      ]
+    },
+    {
+      "path": "stil/fachsprache/",
+      "title": "Fachsprache",
+      "competencies": [
+        "fachsprache"
+      ]
+    },
+    {
+      "path": "ebenen/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kommunikationsmodell"
+    },
+    {
+      "path": "ebenen/sache-beziehung/",
+      "title": "Sache und Beziehung",
+      "competencies": [
+        "sach-und-beziehungsebene"
+      ]
+    },
+    {
+      "path": "ebenen/streit/",
+      "title": "Streit verstehen",
+      "competencies": [
+        "sach-und-beziehungsebene"
+      ]
+    },
+    {
+      "path": "beeinflussung/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/nachricht-und-kommentar",
+        "deutsch/rhetorische-figuren"
+      ]
+    },
+    {
+      "path": "beeinflussung/woerter/",
+      "title": "Wörter, die lenken",
+      "competencies": [
+        "manipulation-durch-sprache"
+      ]
+    },
+    {
+      "path": "beeinflussung/saetze/",
+      "title": "Sätze, die lenken",
+      "competencies": [
+        "manipulation-durch-sprache"
+      ]
+    },
+    {
+      "path": "abwertung/muster/",
+      "title": "Muster erkennen",
+      "competencies": [
+        "diskriminierende-sprache"
+      ]
+    },
+    {
+      "path": "abwertung/genau/",
+      "title": "Genau statt abwertend",
+      "competencies": [
+        "diskriminierende-sprache"
+      ]
+    }
+  ]
+}
