@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: [deutsch/erbwort-lehnwort-fremdwort, deutsch/bedeutungswandel]
+scope: "Wiederholung: Erbwort, Lehnwort, Fremdwort und Bedeutungswandel."
+blocks:
+  - type: text
+    text: "**Erbwort, Lehnwort, Fremdwort:** Ein Erbwort war schon immer Teil des Deutschen. Ein Lehnwort kam von außen und hat sich angepasst, wie „Fenster“. Ein Fremdwort klingt noch fremd, wie „Smartphone“."
+  - type: text
+    text: "**Bedeutungswandel:** Ein Wort bleibt, seine Bedeutung ändert sich. „billig“ hieß früher „angemessen“, heute meist „preiswert“ oder „minderwertig“."
+  - type: self-test
+    question: "Welches Wort ist ein Lehnwort?"
+    options:
+      - {
+          text: "„Keller“ (aus lateinisch „cellarium“)",
+          correct: true,
+          info: "Es kam aus dem Lateinischen und sieht heute deutsch aus.",
+        }
+      - { text: "„Computer“", correct: false, info: "Schreibung und Aussprache sind noch englisch: ein Fremdwort." }

@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Neue Wörter
+competencies: [sprachwandel]
+scope: "Neue Wörter entstehen durch Sprachkontakt, durch neue Sachen und Technik, durch Sprachökonomie (Kürzen) und durch digitale Kommunikation. Beispiele: Fenster, Büro, chillen, Smartphone, Kita, Akku, googeln, liken."
+blocks:
+  - type: section
+    id: einstieg
+    title: Was kannten deine Urgroßeltern?
+    blocks:
+      - type: text
+        text: "„Fenster“ sagten Menschen schon vor tausend Jahren. „Akku“, „Smartphone“ und „googeln“ kannten deine Urgroßeltern als Kinder nicht. Warum kommen Wörter dazu?"
+  - type: section
+    id: ursachen
+    title: Vier Ursachen
+    blocks:
+      - type: text
+        text: "Sprache wandelt sich ständig. Bei neuen Wörtern hilft dir eine von vier Fragen."
+      - type: table
+        caption: Ursachen für neue Wörter
+        header: [Ursache, Frage]
+        rows:
+          - ["Sprachkontakt", "Kam das Wort von außen?"]
+          - ["neue Sache oder Technik", "Gab es die Sache vorher nicht?"]
+          - ["Sprachökonomie", "Ist das Wort kürzer geworden?"]
+          - ["digitale Kommunikation", "Kommt es aus Internet und Handy?"]
+      - type: example
+        title: Ein Wort, zwei Ursachen
+        blocks:
+          - type: text
+            text: "„Smartphone“ kam aus dem Englischen **und** benennt ein neues Gerät. Manchmal wirken zwei Ursachen zusammen."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: categorization
+        id: ursache-sortieren
+        text: Welche Ursache passt am besten?
+        criterion: "Merkmal: Ursache des neuen Wortes"
+        categories: [Kontakt mit anderen Sprachen, Kürzen, Internet und Handy]
+        items:
+          - {
+              text: "Büro (französisch „bureau“)",
+              category: Kontakt mit anderen Sprachen,
+              hint: "Woher kommt das Wort in der Klammer?",
+              reason: "Aus dem Französischen.",
+            }
+          - {
+              text: "Kita (Kindertagesstätte)",
+              category: Kürzen,
+              hint: "Vergleiche die Länge mit dem Wort in der Klammer.",
+              reason: "Die Kurzform spart Silben.",
+            }
+          - {
+              text: "Akku (Akkumulator)",
+              category: Kürzen,
+              hint: "Vergleiche die Länge mit dem Wort in der Klammer.",
+              reason: "Die Kurzform spart Silben.",
+            }
+          - {
+              text: "chillen (englisch „to chill“)",
+              category: Kontakt mit anderen Sprachen,
+              hint: "Woher kommt das Wort in der Klammer?",
+              reason: "Aus dem Englischen.",
+            }
+          - text: "liken (Zustimmung in sozialen Netzwerken)"
+            category: Internet und Handy
+            hint: "Wo tut man das?"
+            reason: "Die Handlung gibt es erst in sozialen Netzwerken."
+            alsoAccepted:
+              [{ category: Kontakt mit anderen Sprachen, reason: "„liken“ kommt auch vom englischen „to like“." }]
+          - text: "googeln"
+            category: Internet und Handy
+            hint: "Wo tut man das?"
+            reason: "Das Verb kommt vom Namen einer Suchmaschine."
+        explanation: Oft gibt das Herkunftswort den entscheidenden Hinweis.
+      - type: vue-component
+        id: woerter-steckbrief
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          tasks:
+            - kern: Fenster
+              netz:
+                - { wort: Öffnung, verbindung: [Oberbegriff] }
+                - { wort: Dachfenster, verbindung: [Unterbegriff] }
+                - { wort: Fensterbank, verbindung: [Wortfamilie] }
+              feld: ursache
+              zeit:
+                - { wann: "Latein:", was: "fenestra (Öffnung in der Wand)" }
+                - { wann: "um 1000:", was: "althochdeutsch fenstar" }
+                - { wann: "heute:", was: "Fenster" }
+              loesung: [Sprachkontakt]
+              hinweis: "Kam das Wort von außen? Gab es die Sache vorher nicht? Ist es kürzer geworden? Schau auf den Anfang der Zeitleiste."
+              erklaerung: "Das Wort kommt aus dem Lateinischen. Die Germanen übernahmen es mit dem römischen Bauen."
+            - kern: Kita
+              netz:
+                - { wort: Kindertagesstätte, verbindung: [Synonym] }
+                - { wort: Einrichtung, verbindung: [Oberbegriff] }
+                - { wort: Kita-Platz, verbindung: [Wortfamilie] }
+              feld: ursache
+              zeit:
+                - { wann: "zuerst:", was: "Kindertagesstätte" }
+                - { wann: "dann:", was: "Kita" }
+              loesung: [Sprachökonomie]
+              hinweis: "Kam das Wort von außen? Gab es die Sache vorher nicht? Ist es kürzer geworden? Vergleiche die beiden Stationen."
+              erklaerung: "Aus sieben Silben werden zwei."
+            - kern: Smartphone
+              netz:
+                - { wort: Handy, verbindung: [Oberbegriff] }
+                - { wort: Smartphonehülle, verbindung: [Wortfamilie] }
+              feld: ursache
+              zeit:
+                - { wann: "Englisch:", was: "smart (klug) und phone (Telefon)" }
+                - { wann: "heute:", was: "Smartphone, ein Gerät, das es früher nicht gab" }
+              loesung: ["neue Sache oder Technik", Sprachkontakt]
+              hinweis: "Kam das Wort von außen? Gab es die Sache vorher nicht? Ist es kürzer geworden? Lies beide Stationen."
+              erklaerung: "Neues Gerät und englisches Wort: beide Antworten gelten."
+            - kern: liken
+              netz:
+                - { wort: gutfinden, verbindung: [Synonym] }
+                - { wort: entliken, verbindung: [Gegenwort] }
+                - { wort: Like, verbindung: [Wortfamilie] }
+              feld: ursache
+              zeit:
+                - { wann: "Englisch:", was: "to like (mögen)" }
+                - { wann: "heute:", was: "liken: in sozialen Netzwerken zustimmen" }
+              loesung: [digitale Kommunikation, Sprachkontakt]
+              hinweis: "Kam das Wort von außen? Gab es die Sache vorher nicht? Ist es kürzer geworden? Frag auch: Wo tut man das?"
+              erklaerung: "Ein englisches Wort für eine Handlung im Netz: beide Antworten gelten."
+        examples:
+          accepted:
+            - { answer: { wahl: Sprachkontakt }, seed: 1 }
+          rejected:
+            - { answer: { wahl: Sprachökonomie }, seed: 1 }
+      - type: single-choice
+        id: wandel-immer
+        text: Welche Aussage über Sprachwandel stimmt?
+        options:
+          - { text: "Er geht auch heute weiter.", correct: true, info: "„googeln“ und „liken“ sind junge Beispiele." }
+          - {
+              text: "Er hat erst mit dem Internet begonnen.",
+              correct: false,
+              info: "„Fenster“ wurde schon vor über tausend Jahren übernommen.",
+            }
+          - {
+              text: "Er macht eine Sprache immer schlechter.",
+              correct: false,
+              info: "Neue Wörter benennen Neues oder sparen Zeit. Das ist keine Verschlechterung.",
+            }
+        explanation: Sprache passt sich dem an, was Menschen sagen wollen.
+      - type: ordering
+        id: woerter-alter
+        text: "Ordne von alt nach neu, wann das Wort ins Deutsche kam."
+        items: [Fenster, Büro, Smartphone]
+        explanation: "„Fenster“ kam im frühen Mittelalter, „Büro“ um 1700, „Smartphone“ erst mit dem Gerät."
+      - type: text
+        text: "Nicht nur Wörter ändern sich. Auf der nächsten Seite geht es um Formen und Sätze."

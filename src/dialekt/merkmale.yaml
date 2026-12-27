@@ -25,11 +25,11 @@ blocks:
         text: "Ein **Dialekt** gehört zu einer Region. Du erkennst ihn an drei Arten von Merkmalen. Er folgt Regeln und ist kein falsches Deutsch."
       - type: table
         caption: Drei Arten von Merkmalen
-        header: [Art, Beispiel, Standardsprache]
+        header: [Art, "Dialekt und Standardsprache"]
         rows:
-          - ["Wort", "Sonnabend (Norden)", "auch: Samstag"]
-          - ["Laut", "Water, Appel, maken (Niederdeutsch)", "Wasser, Apfel, machen"]
-          - ["Grammatik", "der Paul, die Anna (Mitte und Süden)", "Paul, Anna"]
+          - ["Wort", "Sonnabend (Norden), auch Samstag"]
+          - ["Laut", "Water, Appel, maken (niederdeutsch) – Wasser, Apfel, machen"]
+          - ["Grammatik", "der Paul (Mitte, Süden) – Paul"]
       - type: note
         title: Auch in der Alltagssprache
         blocks:

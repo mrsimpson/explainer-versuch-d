@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Neue Formen
+competencies: [sprachwandel]
+scope: "Auch Grammatik und Schreibung wandeln sich: starke Verben werden schwach (buk, backte), nach wegen steht gesprochen oft der Dativ, die Norm ändert sich (dass, Frau statt Fräulein). Ein Satz der Brüder Grimm zeigt Unterschiede zu heute."
+blocks:
+  - type: section
+    id: einstieg
+    title: Buk oder backte?
+    blocks:
+      - type: text
+        text: "In alten Büchern steht: „Sie **buk** einen Kuchen.“ Du sagst wohl: „Sie **backte**.“ Die alte Form ändert den Vokal, die neue hängt „-te“ an."
+  - type: section
+    id: grammatik
+    title: Formen und Regeln
+    blocks:
+      - type: table
+        caption: Wandel bei Formen
+        header: [Früher oder geschrieben, Heute oder gesprochen]
+        rows:
+          - ["sie buk", "sie backte"]
+          - ["sie molk", "sie melkte"]
+          - ["wegen des Regens", "wegen dem Regen"]
+      - type: text
+        text: "Nach **wegen** steht geschrieben der Genitiv. Gesprochen ist auch der Dativ Standardsprache; geschrieben wirkt er umgangssprachlich. Auch Regeln ändern sich: Seit 1996 schreibt man „dass“ statt „daß“, und als Anrede sagt man „Frau“ statt „Fräulein“. Das ist **Wandel der Norm**."
+      - type: quote
+        text: "In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön, aber die jüngste war so schön, daß die Sonne selber, die doch so vieles gesehen hat, sich verwunderte so oft sie ihr ins Gesicht schien. Nahe bei dem Schlosse des Königs lag ein großer dunkler Wald, und in dem Walde unter einer alten Linde war ein Brunnen."
+        origin: { author: Brüder Grimm, work: "Der Froschkönig oder der eiserne Heinrich", year: 1857 }
+        source: "https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_(1857)"
+        licence: gemeinfrei
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: damals-heute
+        text: "Ordne jeder Stelle aus dem Märchen die heutige Form zu."
+        pairs:
+          - { left: "daß", right: "dass" }
+          - { left: "in dem Walde", right: "im Wald" }
+          - { left: "dessen Töchter waren alle schön", right: "dessen Töchter alle schön waren" }
+          - { left: "wo das Wünschen noch geholfen hat", right: "als das Wünschen noch half" }
+        explanation: Schreibung, Endungen, Satzbau und Zeitform haben sich verändert.
+      - type: single-choice
+        id: im-wald
+        text: "Warum sagt man heute meist „im Wald“ statt „in dem Walde“?"
+        options:
+          - { text: "Man spart Silben und wird trotzdem verstanden.", correct: true, info: "Das ist Sprachökonomie." }
+          - { text: "„Walde“ war schon immer falsch.", correct: false, info: "Die Endung -e war damals üblich." }
+          - {
+              text: "Ein englisches Wort hat „Walde“ ersetzt.",
+              correct: false,
+              info: "„Wald“ ist geblieben, nur die Form ist kürzer.",
+            }
+        explanation: "Die Dativ-Endung -e ist weitgehend verschwunden, „in dem“ zieht sich zu „im“ zusammen."
+      - type: multiple-choice
+        id: wegen-standard
+        text: "Welche Sätze sind in einem Sachtext in Ordnung?"
+        options:
+          - {
+              text: "Wegen des Sturms fällt der Ausflug aus.",
+              correct: true,
+              info: "Genitiv: die geschriebene Standardsprache.",
+            }
+          - {
+              text: "Wegen dem Sturm fällt der Ausflug aus.",
+              correct: false,
+              info: "Gesprochen üblich, geschrieben umgangssprachlich.",
+            }
+          - {
+              text: "Der Ausflug fällt wegen des starken Regens aus.",
+              correct: true,
+              info: "Auch in der Satzmitte steht der Genitiv.",
+            }
+        explanation: In geschriebenen Sachtexten steht nach wegen der Genitiv.
+      - type: vue-component
+        id: norm-steckbrief
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          tasks:
+            - kern: "Fräulein (als Anrede)"
+              netz:
+                - { wort: Anrede, verbindung: [Oberbegriff] }
+                - { wort: "Frau", verbindung: [Oberbegriff] }
+              feld: ursache
+              zeit:
+                - { wann: "früher:", was: "Anrede für unverheiratete Frauen" }
+                - { wann: "heute:", was: "„Frau“, unabhängig vom Familienstand" }
+              loesung: [Wandel der Norm]
+              hinweis: "Kam das Wort von außen? Gab es die Sache vorher nicht? Ist es kürzer geworden? Frag auch: Was gilt heute als richtig und höflich?"
+              erklaerung: "Die Regel für die Anrede hat sich geändert: Der Familienstand spielt keine Rolle mehr."
+        examples:
+          accepted:
+            - { answer: { wahl: Wandel der Norm } }
+          rejected:
+            - { answer: { wahl: Sprachkontakt } }
+      - type: open-task
+        id: maerchen-vergleichen
+        task: "Vergleiche den Märchensatz oben mit heutigem Deutsch. Nenne drei Unterschiede und begründe jeden."
+        points:
+          - { text: "Du nennst drei Stellen aus dem Satz.", source: "/sprachwandel/neue-formen/#grammatik" }
+          - {
+              text: "Zu jeder Stelle schreibst du, wie man es heute sagt.",
+              source: "/sprachwandel/neue-formen/#grammatik",
+            }
+          - {
+              text: "Zu jeder Stelle steht ein Grund: Norm der Rechtschreibung, Kürzen oder Satzbau.",
+              source: "/sprachwandel/neue-formen/#grammatik",
+            }
+        solution: "Zum Beispiel: „daß“ heißt heute „dass“ (neue Rechtschreibung, Norm). „in dem Walde“ heißt „im Wald“ (kürzer). „dessen Töchter waren alle schön“ heißt „dessen Töchter alle schön waren“: Heute steht das Verb im Nebensatz am Ende."

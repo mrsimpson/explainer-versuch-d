@@ -4,7 +4,7 @@ strand: deutsch/sprache
 title: Sprache und Wirkung
 intro: "Was macht Sprache – und was macht sie mit uns? Sprache ändert sich, zeigt, woher wir kommen, und kann informieren, lenken oder verletzen. Hier übst du, das zu erkennen."
 languages: [de]
-chapters: [dialekt]
+chapters: [sprachwandel, dialekt]
 sources:
   - title: DWDS – Digitales Wörterbuch der deutschen Sprache
     url: https://www.dwds.de/
@@ -12,6 +12,8 @@ sources:
     url: https://www.duden.de/
   - title: Atlas zur deutschen Alltagssprache
     url: https://www.atlas-alltagssprache.de/
+  - title: "Brüder Grimm, Der Froschkönig (1857), Wikisource"
+    url: https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_(1857)
   - title: "Wikipedia: Zweite Lautverschiebung, Benrather Linie, Niederdeutsche Sprache"
     url: https://de.wikipedia.org/wiki/Niederdeutsche_Sprache
 scope:

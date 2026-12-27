@@ -222,7 +222,7 @@ Kapitel 6 hat keine Wiederholungsseite: Die Voraussetzung (`manipulation-durch-s
       and wait. A change: change the pattern first.
       Creator: Angenommen, wie du es vorschlägst. Offene Fragen entscheidest du selbst und schreibst sie in den Plan.
 - [x] Kapitel 2 fertig: Wiederholung und Merkmale eines Dialekts
-- [ ] Kapitel 1 Sprachwandel: Wortnetz bauen, Wiederholung, Neue Wörter, Neue Formen
+- [x] Kapitel 1 Sprachwandel: Wortnetz bauen, Wiederholung, Neue Wörter, Neue Formen
 - [ ] Kapitel 3 Stil und Fachsprache: stil.ts, StilRegler, StilUmformen, Test mit vielen Seeds
 - [ ] Kapitel 4 Zwei Ebenen: ZweiEbenen, Sache und Beziehung, Streit verstehen
 - [ ] Kapitel 5 Beeinflussung: Beeinflussung (generiert), Wertung im Wortnetz

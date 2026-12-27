@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sprachwandel
+summary: Warum kommen neue Wörter auf, und warum ändern sich Formen?
+pages: [wiederholung, neue-woerter, neue-formen]
